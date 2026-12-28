@@ -36,6 +36,7 @@
                 <i class="fas fa-briefcase"></i>
                 <span>Projets</span>
             </a>
+            <a href="stage.html" class="nav-link"><i class="fas fa-building"></i><span>Stage</span></a>
             <a href="competences.html" class="nav-link active">
                 <i class="fas fa-graduation-cap"></i>
                 <span>Compétences BUT</span>
@@ -44,10 +45,10 @@
                 <i class="fas fa-envelope"></i>
                 <span>Contact</span>
             </a>
-            <a href="competencesAbandonees.html" class="nav-link">
+            <!--<a href="competencesAbandonees.html" class="nav-link">
                 <i class="fas fa-envelope"></i>
                 <span>Compétences Abandonnées</span>
-            </a>
+            </a>-->
         </nav>
 
         <!-- Menu hamburger -->
@@ -499,7 +500,7 @@
 
             <!-- Compétence 1 : Réaliser - Niveau 2 -->
             <div class="categorie-competences">
-                <h3><i class="fas fa-code"></i> COMPÉTENCE 1 : RÉALISER UN DÉVELOPPEMENT D'APPLICATION</h3>
+                <h3 id="realiser"><i class="fas fa-code"></i> COMPÉTENCE 1 : RÉALISER UN DÉVELOPPEMENT D'APPLICATION</h3>
                 <div class="grille-competences">
                     <div class="carte-competence">
                         <span class="badge-niveau">Niveau 2</span>
@@ -570,7 +571,7 @@
 
             <!-- Compétence 2 : Optimiser - Niveau 2 -->
             <div class="categorie-competences">
-                <h3><i class="fas fa-chart-line"></i> COMPÉTENCE 2 : OPTIMISER DES APPLICATIONS</h3>
+                <h3 id="optimiser"><i class="fas fa-chart-line"></i> COMPÉTENCE 2 : OPTIMISER DES APPLICATIONS</h3>
                 <div class="grille-competences">
                     <div class="carte-competence">
                         <span class="badge-niveau">Niveau 2</span>
@@ -640,7 +641,7 @@
 
             <!-- Compétence 3 : Administrer - Niveau 2 -->
             <div class="categorie-competences">
-                <h3><i class="fas fa-server"></i> COMPÉTENCE 3 : ADMINISTRER DES SYSTÈMES INFORMATIQUES COMMUNICANTS COMPLEXES</h3>
+                <h3 id="administrer"><i class="fas fa-server"></i> COMPÉTENCE 3 : ADMINISTRER DES SYSTÈMES INFORMATIQUES COMMUNICANTS COMPLEXES</h3>
                 <div class="grille-competences">
                     <div class="carte-competence">
                         <span class="badge-niveau">Niveau 2</span>
@@ -709,7 +710,7 @@
 
             <!-- Compétence 4 : Gérer les données - Niveau 2 -->
             <div class="categorie-competences">
-                <h3><i class="fas fa-database"></i> COMPÉTENCE 4 : GÉRER DES DONNÉES DE L'INFORMATION</h3>
+                <h3 id="gerer-donnees"><i class="fas fa-database"></i> COMPÉTENCE 4 : GÉRER DES DONNÉES DE L'INFORMATION</h3>
                 <div class="grille-competences">
                     <div class="carte-competence">
                         <span class="badge-niveau">Niveau 2</span>
@@ -779,7 +780,7 @@
 
             <!-- Compétence 5 : Conduire - Niveau 2 -->
             <div class="categorie-competences">
-                <h3><i class="fas fa-project-diagram"></i> COMPÉTENCE 5 : CONDUIRE UN PROJET</h3>
+                <h3 id="conduire"><i class="fas fa-project-diagram"></i> COMPÉTENCE 5 : CONDUIRE UN PROJET</h3>
                 <div class="grille-competences">
                     <div class="carte-competence">
                         <span class="badge-niveau">Niveau 2</span>
@@ -849,7 +850,7 @@
 
             <!-- Compétence 6 : Collaborer - Niveau 2 -->
             <div class="categorie-competences">
-                <h3><i class="fas fa-users"></i> COMPÉTENCE 6 : COLLABORER AU SEIN D'UNE ÉQUIPE INFORMATIQUE</h3>
+                <h3 id="collaborer"><i class="fas fa-users"></i> COMPÉTENCE 6 : COLLABORER AU SEIN D'UNE ÉQUIPE INFORMATIQUE</h3>
                 <div class="grille-competences">
                     <div class="carte-competence">
                         <span class="badge-niveau">Niveau 2</span>
@@ -1237,7 +1238,7 @@
 <!-- Footer -->
 <footer class="footer">
     <div class="container">
-        <p>&copy; 2025 Mon Portfolio. Tous droits réservés.</p>
+        <p>&copy; 2026 Mon Portfolio. Tous droits réservés.</p>
         <div class="social-links">
             <a href="https://linkedin.com/in/chloe-larcher-hachez" aria-label="LinkedIn">LinkedIn</a>
             <a href="https://github.com/chloe405" aria-label="GitHub">GitHub</a>
@@ -1334,6 +1335,10 @@
             observer.observe(card);
         });
     });
+</script>
+<script>
+const cible=location.hash&&document.getElementById(location.hash.slice(1));
+if(cible){document.querySelector('.nav-annee-btn[data-annee="2"]').click();setTimeout(()=>cible.scrollIntoView(),200);}
 </script>
 </body>
 </html>

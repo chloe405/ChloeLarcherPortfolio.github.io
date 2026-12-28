@@ -1,306 +1,133 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chloé Larcher — Portfolio</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chloé Larcher — Portfolio</title>
+<meta name="description" content="Portfolio de Chloé Larcher-Hachez, étudiante en BUT Informatique à l’IUT de Montpellier-Sète : projets, stage, compétences et contact.">
+<meta name="theme-color" content="#12372a">
+<link rel="icon" href="assets/plantes/feuille.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <div class="cadre">
+    <a class="marque" href="index.html">Chloé Larcher</a>
+    <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Navigation principale">
+    <ul>
+      <li><a href="index.html" aria-current="page">Accueil</a></li>
+      <li><a href="about.html">À propos</a></li>
+      <li><a href="index.html#projects">Projets</a></li>
+      <li><a href="stage.html">Stage</a></li>
+      <li><a href="competences.html">Compétences BUT</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    </nav>
+  </div>
+</header>
+<main id="contenu">
+<section class="accueil">
+<div class="feuillage" aria-hidden="true"><img class="f1" src="assets/plantes/palme.svg" alt=""><img class="f2" src="assets/plantes/laurier.svg" alt=""><img class="f3" src="assets/plantes/fougere.svg" alt=""><img class="f4" src="assets/plantes/eucalyptus.svg" alt=""><img class="f5" src="assets/plantes/mimosa.svg" alt=""><img class="f6" src="assets/plantes/olivier.svg" alt=""></div>
+<div class="cadre">
+<h1>Chloé Larcher</h1>
+<p class="chapo">Étudiante en BUT Informatique à l’IUT Montpellier-Sète, je veux devenir développeuse full-stack.</p>
 
-<!-- Navigation -->
-<nav class="navbar" id="navbar">
-    <div class="nav-container container">
-        <div class="nav-logo">
-            <a href="index.html">C.LARCHER</a>
-        </div>
-
-        <nav class="nav-menu" id="navMenu">
-            <a href="index.html" class="nav-link active">
-                <i class="fas fa-home"></i>
-                <span>Accueil</span>
-            </a>
-            <a href="about.html" class="nav-link">
-                <i class="fas fa-user"></i>
-                <span>À propos</span>
-            </a>
-            <a href="#projects" class="nav-link">
-                <i class="fas fa-briefcase"></i>
-                <span>Projets</span>
-            </a>
-            <a href="stage.html" class="nav-link"><i class="fas fa-building"></i><span>Stage</span></a>
-            <a href="competences.html" class="nav-link">
-                <i class="fas fa-graduation-cap"></i>
-                <span>Compétences BUT</span>
-            </a>
-            <a href="#contact" class="nav-link">
-                <i class="fas fa-envelope"></i>
-                <span>Contact</span>
-            </a>
-        </nav>
-
-        <button class="hamburger" id="hamburgerBtn" aria-label="Menu" aria-expanded="false">
-            <span class="hamburger-line"></span>
-            <span class="hamburger-line"></span>
-            <span class="hamburger-line"></span>
-        </button>
-    </div>
-    <div class="mobile-overlay" id="mobileOverlay"></div>
-</nav>
-
-<!-- Hero -->
-<section class="hero">
-    <div class="container">
-        <div class="hero-content">
-            <div class="hero-badges">
-                <span class="badge">🌸 Disponible pour un stage</span>
-                <span class="badge">💻 Développeuse Full-Stack</span>
-            </div>
-            <h1 class="hero-title">Chloé<br>Larcher</h1>
-            <p class="hero-subtitle">
-                Étudiante en BUT Informatique · IUT Montpellier-Sète<br>
-                Passionnée par le développement web &amp; les nouvelles technologies
-            </p>
-            <div class="hero-cta">
-                <a href="#projects" class="btn btn-primary">🎯 Voir mes projets</a>
-                <a href="#contact" class="btn btn-outline">💌 Me contacter</a>
-                <a href="assets/docs/cv_chloe_larcher_hachez.pdf" class="btn btn-text" download>📄 Mon CV</a>
-            </div>
-        </div>
-
-        <div class="hero-visual">
-            <div class="floating-shapes">
-                <div class="shape shape-1"></div>
-                <div class="shape shape-2"></div>
-                <div class="shape shape-3"></div>
-                <div class="shape shape-4"></div>
-                <!-- Petites fleurs SVG -->
-                <svg style="position:absolute;top:30%;left:40%;width:120px;opacity:0.5;animation:floatShape 7s ease-in-out infinite" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="50" cy="30" r="12" fill="#f4a7b9"/>
-                    <circle cx="70" cy="50" r="12" fill="#f4a7b9"/>
-                    <circle cx="50" cy="70" r="12" fill="#f4a7b9"/>
-                    <circle cx="30" cy="50" r="12" fill="#f4a7b9"/>
-                    <circle cx="50" cy="50" r="10" fill="#fde8ef"/>
-                </svg>
-            </div>
-        </div>
-    </div>
-
-    <div class="hero-scroll">
-        <div class="scroll-indicator"></div>
-        <span>Découvrir</span>
-    </div>
+<p class="actions"><a class="bouton" href="#projects">Voir mes projets</a> <a class="bouton clair" href="#contact">Me contacter</a> <a class="lien" href="assets/docs/cv_chloe_larcher_hachez.pdf" download>Télécharger mon CV</a></p>
+</div>
 </section>
+<section id="projects" class="projets"><div class="cadre">
+<h2>Mes Projets</h2>
+<div class="jardin">
+<article class="projet vedette">
+<div class="vue"><img class="pousse" src="assets/plantes/olivier.svg" alt=""><img class="capture" src="assets/images/web/Accueil_Office.jpg" width="1600" height="575" alt=""></div>
+<div class="legende">
+<h3><a href="project7.html">Office du commerce et de l'artisanat</a></h3>
+<p class="date">BUT 3, semestre 5 — septembre 2026 à janvier 2027</p>
+<p>Une plateforme web et mobile : site vitrine responsive, outil d’administration et application Android</p>
+<ul class="techno"><li>Symfony</li><li>React</li><li>Android</li><li>Docker</li><li>SonarQube</li></ul>
+</div>
+</article>
+<article class="projet">
+<div class="vue"><img class="pousse" src="assets/plantes/fougere.svg" alt=""><img class="capture" src="assets/images/web/nodle2.jpg" width="1600" height="766" alt="" loading="lazy"></div>
+<div class="legende">
+<h3><a href="project6.html">Noodle</a></h3>
+<p class="date">Semestre 4 — janvier à juin 2026</p>
+<p>Des sondages pour trouver une date à plusieurs</p>
 
-<!-- Projects -->
-<section id="projects" class="projects">
-    <div class="container">
-        <h2 class="section-title">Mes Projets</h2>
-        <div class="projects-grid">
-
-            <article class="project-card animate-on-scroll">
-                <div class="project-image">
-                    <img src="assets/images/pokemon.jpg" alt="Jeu Pokémon TCG">
-                </div>
-                <div class="project-content">
-                    <h3>Jeu Pokémon TCG</h3>
-                    <p>Jeu de cartes Pokémon en Java avec interface graphique FXML</p>
-                    <div class="project-tags">
-                        <span class="tag">Java</span>
-                        <span class="tag">FXML</span>
-                    </div>
-                    <a href="project1.html" class="btn btn-outline">Voir le projet</a>
-                </div>
-            </article>
-
-            <article class="project-card animate-on-scroll">
-                <div class="project-image">
-                    <img src="assets/images/vm.jpg" alt="Machines Virtuelles">
-                </div>
-                <div class="project-content">
-                    <h3>Machines Virtuelles &amp; Serveurs</h3>
-                    <p>Création de VMs pour une communication par mail sous Linux</p>
-                    <div class="project-tags">
-                        <span class="tag">VirtualBox</span>
-                        <span class="tag">Linux Ubuntu</span>
-                    </div>
-                    <a href="project2.html" class="btn btn-outline">Voir le projet</a>
-                </div>
-            </article>
-
-            <article class="project-card animate-on-scroll">
-                <div class="project-image">
-                    <img src="assets/images/democrat.png" alt="Application de vote">
-                </div>
-                <div class="project-content">
-                    <h3>Application Web de Vote</h3>
-                    <p>Plateforme de vote démocratique avec base de données SQL</p>
-                    <div class="project-tags">
-                        <span class="tag">HTML/CSS</span>
-                        <span class="tag">Bulma</span>
-                        <span class="tag">SQL</span>
-                    </div>
-                    <a href="project3.html" class="btn btn-outline">Voir le projet</a>
-                </div>
-            </article>
-
-            <article class="project-card animate-on-scroll">
-                <div class="project-image">
-                    <img src="assets/images/BDD.png" alt="Base de Données SQL">
-                </div>
-                <div class="project-content">
-                    <h3>Base de Données SQL</h3>
-                    <p>Modélisation et gestion d'un réseau de cinémas</p>
-                    <div class="project-tags">
-                        <span class="tag">SQL</span>
-                        <span class="tag">Looping</span>
-                    </div>
-                    <a href="project4.html" class="btn btn-outline">Voir le projet</a>
-                </div>
-            </article>
-
-            <article class="project-card animate-on-scroll">
-                <div class="project-image">
-                    <img src="assets/images/nuitInfo2025.png" alt="Nuit de l'info 2025">
-                </div>
-                <div class="project-content">
-                    <h3>Nuit de l'info 2025</h3>
-                    <p>Le Village Numérique Résistant : comment les établissements scolaires peuvent tenir tête aux Big Tech ?</p>
-                    <div class="project-tags">
-                        <span class="tag">HTML</span>
-                        <span class="tag">React</span>
-                        <span class="tag">CSS</span>
-
-                    </div>
-                    <a href="projet5.html" class="btn btn-outline">Voir le projet</a>
-                </div>
-            </article>
-
-            <article class="project-card animate-on-scroll">
-                <div class="project-image">
-                    <img src="assets/images/noodle1.png" alt="Nuit de l'info 2025">
-                </div>
-                <div class="project-content">
-                    <h3>Noodle</h3>
-                    <p>Création de sondages interactifs</p>
-                    <div class="project-tags">
-                        <span class="tag">HTML</span>
-                        <span class="tag">JS</span>
-                        <span class="tag">CSS</span>
-                        <span class="tag">MySQL</span>
-
-
-                    </div>
-                    <a href="project6.html" class="btn btn-outline">Voir le projet</a>
-                </div>
-            </article>
-
-            <article class="project-card animate-on-scroll">
-                <div class="project-image">
-                    <img src="assets/images/projet7Vignette.png" alt="office du commerce et de l'artisanat">
-                </div>
-                <div class="project-content">
-                    <h3>Office du commerce et de l'artisanat</h3>
-                    <p>Une plateforme web et mobile : site vitrine responsive, outil d’administration et application Android</p>
-                    <div class="project-tags">
-                        <span class="tag">Symfony</span>
-                        <span class="tag">React</span>
-                        <span class="tag">Android</span>
-                        <span class="tag">Docker</span>
-                        <span class="tag">SonarQube</span>
-                    </div>
-                    <a href="project7.html" class="btn btn-outline">Voir le projet</a>
-                </div>
-            </article>
-
-        </div>
-    </div>
-</section>
-
-<!-- Contact -->
-<section id="contact" class="contact">
-    <div class="container">
-        <h2 class="section-title">Me contacter</h2>
-        <div class="contact-content">
-            <div class="contact-info">
-                <h3>Parlons de vos projets 🌱</h3>
-                <p>Toujours ouverte à de nouvelles opportunités et collaborations — n'hésitez pas à me écrire !</p>
-                <div class="contact-details">
-                    <div class="contact-item">
-                        <strong>Email</strong>
-                        <span>chloe.larcherhachez@yahoo.com</span>
-                    </div>
-                    <div class="contact-item">
-                        <strong>Téléphone</strong>
-                        <span>+33 6 14 43 96 69</span>
-                    </div>
-                    <div class="contact-item">
-                        <strong>Localisation</strong>
-                        <span>Narbonne, France</span>
-                    </div>
-                </div>
-                <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap;">
-                    <a href="https://linkedin.com/in/chloe-larcher-hachez" class="btn btn-primary" target="_blank">
-                        <i class="fab fa-linkedin"></i> LinkedIn
-                    </a>
-                    <a href="https://github.com/chloe405" class="btn btn-outline" target="_blank">
-                        <i class="fab fa-github"></i> GitHub
-                    </a>
-                </div>
-            </div>
-            <div style="display:flex;align-items:center;justify-content:center;">
-                <svg viewBox="0 0 300 300" width="300" height="300" xmlns="http://www.w3.org/2000/svg" style="opacity:0.6">
-                    <!-- Grande fleur décorative -->
-                    <g transform="translate(150,150)">
-                        <ellipse cx="0" cy="-60" rx="20" ry="45" fill="#f4a7b9" opacity="0.8"/>
-                        <ellipse cx="0" cy="-60" rx="20" ry="45" fill="#f4a7b9" opacity="0.8" transform="rotate(60)"/>
-                        <ellipse cx="0" cy="-60" rx="20" ry="45" fill="#f4a7b9" opacity="0.8" transform="rotate(120)"/>
-                        <ellipse cx="0" cy="-60" rx="20" ry="45" fill="#fde8ef" opacity="0.8" transform="rotate(180)"/>
-                        <ellipse cx="0" cy="-60" rx="20" ry="45" fill="#fde8ef" opacity="0.8" transform="rotate(240)"/>
-                        <ellipse cx="0" cy="-60" rx="20" ry="45" fill="#fde8ef" opacity="0.8" transform="rotate(300)"/>
-                        <circle cx="0" cy="0" r="28" fill="#peche" />
-                        <circle cx="0" cy="0" r="28" fill="#f9c784"/>
-                    </g>
-                    <!-- Petites fleurs -->
-                    <g transform="translate(60,80)">
-                        <circle cx="0" cy="-15" r="7" fill="#b8a9d9" opacity="0.7"/>
-                        <circle cx="0" cy="-15" r="7" fill="#b8a9d9" opacity="0.7" transform="rotate(72,0,0)"/>
-                        <circle cx="0" cy="-15" r="7" fill="#b8a9d9" opacity="0.7" transform="rotate(144,0,0)"/>
-                        <circle cx="0" cy="-15" r="7" fill="#b8a9d9" opacity="0.7" transform="rotate(216,0,0)"/>
-                        <circle cx="0" cy="-15" r="7" fill="#b8a9d9" opacity="0.7" transform="rotate(288,0,0)"/>
-                        <circle cx="0" cy="0" r="8" fill="#ede8f7"/>
-                    </g>
-                    <g transform="translate(230,200)">
-                        <circle cx="0" cy="-12" r="6" fill="#7bbf8e" opacity="0.7"/>
-                        <circle cx="0" cy="-12" r="6" fill="#7bbf8e" opacity="0.7" transform="rotate(72,0,0)"/>
-                        <circle cx="0" cy="-12" r="6" fill="#7bbf8e" opacity="0.7" transform="rotate(144,0,0)"/>
-                        <circle cx="0" cy="-12" r="6" fill="#7bbf8e" opacity="0.7" transform="rotate(216,0,0)"/>
-                        <circle cx="0" cy="-12" r="6" fill="#7bbf8e" opacity="0.7" transform="rotate(288,0,0)"/>
-                        <circle cx="0" cy="0" r="7" fill="#e8f7ed"/>
-                    </g>
-                    <!-- Feuilles -->
-                    <ellipse cx="80" cy="220" rx="25" ry="12" fill="#7bbf8e" opacity="0.4" transform="rotate(-30,80,220)"/>
-                    <ellipse cx="200" cy="70" rx="20" ry="10" fill="#7bbf8e" opacity="0.3" transform="rotate(20,200,70)"/>
-                </svg>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- Footer -->
-<footer class="footer">
-    <div class="container">
-        <p>🌸 &copy; 2026 Chloé Larcher-Hachez — Portfolio</p>
-        <div class="social-links">
-            <a href="https://linkedin.com/in/chloe-larcher-hachez" aria-label="LinkedIn">LinkedIn</a>
-            <a href="https://github.com/chloe405" aria-label="GitHub">GitHub</a>
-        </div>
-    </div>
+</div>
+</article>
+<article class="projet">
+<div class="vue logo"><img class="pousse" src="assets/plantes/mimosa.svg" alt=""><img class="capture" src="assets/images/web/nuitInfo2025.jpg" width="1024" height="1024" alt="" loading="lazy"></div>
+<div class="legende">
+<h3><a href="projet5.html">Nuit de l'info 2025</a></h3>
+<p class="date">Décembre 2025 — Nuit de l’Info 2025</p>
+<p>Le Village Numérique Résistant : comment les établissements scolaires peuvent tenir tête aux Big Tech ?</p>
+<ul class="techno"><li>HTML</li><li>React</li><li>CSS</li></ul>
+</div>
+</article>
+<article class="projet">
+<div class="vue"><img class="pousse" src="assets/plantes/eucalyptus.svg" alt=""><img class="capture" src="assets/images/web/democrateQuestion.jpg" width="1600" height="757" alt="" loading="lazy"></div>
+<div class="legende">
+<h3><a href="project3.html">Application Web de Vote</a></h3>
+<p class="date">Septembre 2025 - Janvier 2026</p>
+<p>Plateforme de vote démocratique avec base de données SQL</p>
+<ul class="techno"><li>HTML</li><li>Bulma</li><li>SQL</li></ul>
+</div>
+</article>
+<article class="projet">
+<div class="vue"><img class="pousse" src="assets/plantes/laurier.svg" alt=""><img class="capture" src="assets/images/web/BDD.jpg" width="842" height="492" alt="" loading="lazy"></div>
+<div class="legende">
+<h3><a href="project4.html">Base de Données SQL</a></h3>
+<p class="date">Janvier - Mai 2025</p>
+<p>Modélisation et gestion d'un réseau de cinémas</p>
+<ul class="techno"><li>SQL</li><li>Looping</li></ul>
+</div>
+</article>
+<article class="projet">
+<div class="vue"><img class="pousse" src="assets/plantes/ginkgo.svg" alt=""><img class="capture" src="assets/images/web/JeuPokemon2.jpg" width="1600" height="784" alt="" loading="lazy"></div>
+<div class="legende">
+<h3><a href="project1.html">Jeu Pokémon TCG</a></h3>
+<p class="date">Mars - Mai 2025</p>
+<p>Jeu de cartes Pokémon en Java avec interface graphique FXML</p>
+<ul class="techno"><li>Java</li><li>FXML</li></ul>
+</div>
+</article>
+<article class="projet">
+<div class="vue"><img class="pousse" src="assets/plantes/lavande.svg" alt=""><img class="capture" src="assets/images/web/vm.jpg" width="735" height="490" alt="" loading="lazy"></div>
+<div class="legende">
+<h3><a href="project2.html">Machines Virtuelles &amp; Serveurs</a></h3>
+<p class="date">Janvier 2025</p>
+<p>Création de VMs pour une communication par mail sous Linux</p>
+<ul class="techno"><li>VirtualBox</li><li>Linux Ubuntu</li></ul>
+</div>
+</article>
+</div>
+</div></section>
+<section class="bande-stage"><div class="cadre"><img class="stage-plante" src="assets/plantes/romarin.svg" alt=""><div><h2>Analyse de mon stage chez SARL DBC</h2>
+<p>Stage de développement web de 8 semaines, réalisé d’avril à juin 2026</p>
+<p class="actions"><a class="bouton" href="stage.html">Lire l’analyse du stage</a></p></div></div></section>
+<section id="contact" class="contact"><div class="cadre"><div class="contact-texte"><h2>Me contacter</h2>
+<h3>Parlons de vos projets</h3>
+<p>Une question ou un projet ? Vous pouvez m’écrire ou m’appeler.</p>
+<dl class="coordonnees"><div><dt>Email</dt><dd><a href="mailto:chloe.larcherhachez@yahoo.com">chloe.larcherhachez@yahoo.com</a></dd></div><div><dt>Téléphone</dt><dd><a href="tel:+33614439669">+33 6 14 43 96 69</a></dd></div><div><dt>Localisation</dt><dd>Narbonne, France</dd></div></dl>
+<p class="actions"><a class="bouton" href="https://linkedin.com/in/chloe-larcher-hachez" target="_blank" rel="noopener">LinkedIn</a> <a class="bouton clair" href="https://github.com/chloe405" target="_blank" rel="noopener">GitHub</a></p></div><img class="contact-plante" src="assets/plantes/mimosa.svg" alt=""></div></section>
+</main>
+<footer class="pied">
+  <div class="cadre">
+    <p>&copy; 2026 Chloé Larcher-Hachez, Portfolio</p>
+    <ul>
+      <li><a href="mailto:chloe.larcherhachez@yahoo.com">Email</a></li>
+      <li><a href="https://linkedin.com/in/chloe-larcher-hachez">LinkedIn</a></li>
+      <li><a href="https://github.com/chloe405">GitHub</a></li>
+      <li><a href="assets/docs/cv_chloe_larcher_hachez.pdf" download>CV (PDF)</a></li>
+    </ul>
+  </div>
 </footer>
-
-<script src="js/script.js"></script>
+<script src="js/script.js" defer></script>
 </body>
 </html>

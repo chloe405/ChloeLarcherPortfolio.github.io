@@ -1,182 +1,117 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>À propos — Chloé Larcher</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>À propos — Chloé Larcher</title>
+<meta name="description" content="Portfolio de Chloé Larcher-Hachez, étudiante en BUT Informatique à l’IUT de Montpellier-Sète : projets, stage, compétences et contact.">
+<meta name="theme-color" content="#12372a">
+<link rel="icon" href="assets/plantes/feuille.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <div class="cadre">
+    <a class="marque" href="index.html">Chloé Larcher</a>
+    <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Navigation principale">
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="about.html" aria-current="page">À propos</a></li>
+      <li><a href="index.html#projects">Projets</a></li>
+      <li><a href="stage.html">Stage</a></li>
+      <li><a href="competences.html">Compétences BUT</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    </nav>
+  </div>
+</header>
+<main id="contenu">
+<section class="presentation"><div class="cadre">
+<div class="portrait"><img class="p1" src="assets/plantes/laurier.svg" alt=""><img class="p2" src="assets/plantes/eucalyptus.svg" alt=""><img class="photo" src="assets/images/profile.png" width="225" height="225" alt="Silhouette de Chloé Larcher-Hachez"></div>
+<div class="texte"><h1>À propos de moi</h1>
 
-<nav class="navbar" id="navbar">
-    <div class="nav-container container">
-        <div class="nav-logo"><a href="index.html">C.LARCHER</a></div>
-        <nav class="nav-menu" id="navMenu">
-            <a href="index.html" class="nav-link"><i class="fas fa-home"></i><span>Accueil</span></a>
-            <a href="about.html" class="nav-link active" aria-current="page"><i class="fas fa-user"></i><span>À propos</span></a>
-            <a href="index.html#projects" class="nav-link"><i class="fas fa-briefcase"></i><span>Projets</span></a>
-            <a href="stage.html" class="nav-link"><i class="fas fa-building"></i><span>Stage</span></a>
-            <a href="competences.html" class="nav-link"><i class="fas fa-graduation-cap"></i><span>Compétences BUT</span></a>
-            <a href="index.html#contact" class="nav-link"><i class="fas fa-envelope"></i><span>Contact</span></a>
-        </nav>
-        <button class="hamburger" id="hamburgerBtn" aria-label="Menu" aria-expanded="false">
-            <span class="hamburger-line"></span>
-            <span class="hamburger-line"></span>
-            <span class="hamburger-line"></span>
-        </button>
-    </div>
-    <div class="mobile-overlay" id="mobileOverlay"></div>
-</nav>
-
-<main class="about-page">
-    <div class="container">
-
-        <section class="about-hero">
-            <div class="about-image">
-                <img src="assets/images/profile.png" alt="Photo de Chloé Larcher-Hachez">
-            </div>
-            <div class="about-intro">
-                <h1>À propos de moi</h1>
-                <p>Je m’appelle <strong>Chloé Larcher-Hachez</strong> et je suis étudiante en troisième année de <strong>BUT Informatique</strong>, parcours RACDV (Réalisation d’Applications : Conception, Développement, Validation), à l’IUT de Montpellier-Sète. Dans le cadre d’une double diplomation, je prépare également une licence 3 Management, Technologies et Sciences (eLearning) à l’IAE de Montpellier.</p>
-                <p>Curieuse, je m’intéresse autant au fonctionnement des technologies qu’à leur impact sur la société, ce qui m’a conduite à suivre le diplôme Transition écologique DD-RS. Je sais aussi être autonome et persévérante : pendant mon stage chez SARL DBC, j’ai développé en grande partie seule l’interface d’administration d’un studio de yoga, en corrigeant les bugs au fil des séances. J’apprécie également le travail en équipe, comme lors de la Nuit de l’Info 2025.</p>
-                <p>Après le BUT, je souhaite devenir <strong>développeuse full-stack</strong> afin d’intervenir sur tout le cycle de vie d’une application, de la conception au déploiement. La licence en management complète cette formation technique par des compétences en gestion et en stratégie. À terme, je veux contribuer à des projets qui allient qualité technique et numérique responsable.</p>
-                <div style="display:flex;gap:0.8rem;flex-wrap:wrap;margin-top:1.5rem;">
-                    <a href="assets/docs/cv_chloe_larcher_hachez.pdf" class="btn btn-primary" download>Télécharger mon CV</a>
-                    <a href="index.html#contact" class="btn btn-outline">Me contacter</a>
-                </div>
-            </div>
-        </section>
-
-        <section class="skills animate-on-scroll">
-            <h2>Compétences techniques</h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3><i class="fas fa-code" style="margin-right:8px"></i>Développement &amp; BDD</h3>
-                    <div class="skill-list">
-                        <span class="skill-tag">Java</span>
-                        <span class="skill-tag">PHP</span>
-                        <span class="skill-tag">JavaScript</span>
-                        <span class="skill-tag">HTML5</span>
-                        <span class="skill-tag">CSS3</span>
-                        <span class="skill-tag">MySQL</span>
-                        <span class="skill-tag">Oracle SQL</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3><i class="fas fa-tools" style="margin-right:8px"></i>Outils &amp; méthodes</h3>
-                    <div class="skill-list">
-                        <span class="skill-tag">Git</span>
-                        <span class="skill-tag">Méthodes agiles</span>
-                        <span class="skill-tag">Gestion de projet</span>
-                        <span class="skill-tag">Analyse de données</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3><i class="fas fa-heart" style="margin-right:8px"></i>Savoir-être &amp; langues</h3>
-                    <div class="skill-list">
-                        <span class="skill-tag">Autonomie</span>
-                        <span class="skill-tag">Travail en équipe</span>
-                        <span class="skill-tag">Service client</span>
-                        <span class="skill-tag">Anglais (professionnel)</span>
-                        <span class="skill-tag">Espagnol (notions)</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="experience animate-on-scroll">
-            <h2>Parcours académique &amp; professionnel</h2>
-            <div class="timeline-compact">
-                <div class="timeline-item">
-                    <div class="timeline-date">2026 – 2027</div>
-                    <div class="timeline-content">
-                        <h3>Licence 3 Management, Technologies et Sciences (eLearning)</h3>
-                        <p>IAE Montpellier</p>
-                        <p>Formation en gestion, stratégie et innovation, suivie en double diplomation.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-date">2024 – 2027</div>
-                    <div class="timeline-content">
-                        <h3>BUT Informatique, parcours RACDV</h3>
-                        <p>IUT Montpellier-Sète · Montpellier</p>
-                        <p>Algorithmique, programmation Java, développement web, bases de données et gestion de projet.</p>
-                        <div style="display:flex;gap:0.4rem;flex-wrap:wrap;margin-top:0.8rem">
-                            <span class="skill-tag">Java</span><span class="skill-tag">SQL</span><span class="skill-tag">HTML/CSS</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-date">8 semaines · Avril - Juin 2026</div>
-                    <div class="timeline-content">
-                        <h3>Stage en développement web</h3>
-                        <p>SARL DBC</p>
-                        <p>Refonte du site de VTC LDES et développement de l’interface d’administration du studio Yoga Darshan.</p>
-                        <div style="display:flex;gap:0.4rem;flex-wrap:wrap;margin-top:0.8rem">
-                            <span class="skill-tag">PHP</span><span class="skill-tag">MySQL</span><span class="skill-tag">Autonomie</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-date">Décembre 2025</div>
-                    <div class="timeline-content">
-                        <h3>Nuit de l’Info 2025</h3>
-                        <p>IUT de Montpellier-Sète / Polytech Montpellier</p>
-                        <p>Hackathon étudiant national : développement web en équipe.</p>
-                        <div style="display:flex;gap:0.4rem;flex-wrap:wrap;margin-top:0.8rem">
-                            <span class="skill-tag">Travail en équipe</span><span class="skill-tag">Développement web</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-date">2025 – 2026</div>
-                    <div class="timeline-content">
-                        <h3>Diplôme Transition écologique DD-RS</h3>
-                        <p>Université de Montpellier · Montpellier</p>
-                        <p>Développement durable, responsabilité sociétale et écologie dans les organisations.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-date">Juillet – août 2025</div>
-                    <div class="timeline-content">
-                        <h3>Serveuse et barmaid</h3>
-                        <p>La Brasserie du pont du Diable · Aniane</p>
-                        <p>Service en salle et au bar, accueil des clients, tenue de la caisse.</p>
-                        <div style="display:flex;gap:0.4rem;flex-wrap:wrap;margin-top:0.8rem">
-                            <span class="skill-tag">Service client</span><span class="skill-tag">Gestion du stress</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-date">Août 2022</div>
-                    <div class="timeline-content">
-                        <h3>Adjointe administrative</h3>
-                        <p>Mairie de Mons-la-Trivalle</p>
-                        <p>Accueil du public et tâches administratives.</p>
-                        <div style="display:flex;gap:0.4rem;flex-wrap:wrap;margin-top:0.8rem">
-                            <span class="skill-tag">Administratif</span><span class="skill-tag">Relations publiques</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-    </div>
+<p>Je m’appelle <strong>Chloé Larcher-Hachez</strong> et je suis étudiante en troisième année de <strong>BUT Informatique</strong>, parcours RACDV (Réalisation d’Applications : Conception, Développement, Validation), à l’IUT de Montpellier-Sète. Dans le cadre d’une double diplomation, je prépare également une licence 3 Management, Technologies et Sciences (eLearning) à l’IAE de Montpellier.</p>
+<p>Je suis plutôt curieuse : j’aime comprendre comment une technologie fonctionne, mais aussi ce qu’elle change dans la société. C’est ce qui m’a amenée à suivre le diplôme Transition écologique DD-RS. Je suis à l’aise pour travailler seule et je lâche rarement un problème en cours de route : pendant mon stage chez SARL DBC, j’ai développé en grande partie seule l’interface d’administration d’un studio de yoga, en corrigeant les bugs au fur et à mesure. J’aime aussi travailler en équipe, comme à la Nuit de l’Info 2025.</p>
+<p>Après le BUT, j’aimerais devenir <strong>développeuse full-stack</strong>, pour suivre une application de sa conception à son déploiement. La licence en management m’apporte à côté des bases en gestion et en stratégie. Plus tard, j’aimerais travailler sur des projets qui tiennent compte du numérique responsable.</p>
+<p class="actions"><a class="bouton" href="assets/docs/cv_chloe_larcher_hachez.pdf" download>Télécharger mon CV</a> <a class="bouton clair" href="contact.html">Me contacter</a></p></div>
+</div></section>
+<section class="parcours"><div class="cadre"><h2>Parcours académique &amp; professionnel</h2>
+<ol class="tige">
+<li><p class="quand">2026 – 2027</p><div><h3>Licence 3 Management, Technologies et Sciences (eLearning)</h3>
+<p class="ou">IAE Montpellier</p>
+<p>Formation en gestion, stratégie et innovation, suivie en double diplomation.</p></div></li>
+<li><p class="quand">2024 – 2027</p><div><h3>BUT Informatique, parcours RACDV</h3>
+<p class="ou">IUT Montpellier-Sète, Montpellier</p>
+<p>Algorithmique, programmation Java, développement web, bases de données et gestion de projet.</p><ul class="techno"><li>Java</li><li>SQL</li><li>HTML/CSS</li></ul></div></li>
+<li><p class="quand">Avril – juin 2026, 8&nbsp;semaines</p><div><h3>Stage en développement web</h3>
+<p class="ou">SARL DBC</p>
+<p>Refonte du site de VTC LDES et développement de l’interface d’administration du studio Yoga Darshan.</p><ul class="techno"><li>PHP</li><li>MySQL</li><li>Autonomie</li></ul></div></li>
+<li><p class="quand">Décembre 2025</p><div><h3>Nuit de l’Info 2025</h3>
+<p class="ou">IUT de Montpellier-Sète / Polytech Montpellier</p>
+<p>Hackathon étudiant national : développement web en équipe.</p><ul class="techno"><li>Travail en équipe</li><li>Développement web</li></ul></div></li>
+<li><p class="quand">2025 – 2026</p><div><h3>Diplôme Transition écologique DD-RS</h3>
+<p class="ou">Université de Montpellier, Montpellier</p>
+<p>Développement durable, responsabilité sociétale et écologie dans les organisations.</p></div></li>
+<li><p class="quand">Juillet – août 2025</p><div><h3>Serveuse et barmaid</h3>
+<p class="ou">La Brasserie du pont du Diable, Aniane</p>
+<p>Service en salle et au bar, accueil des clients, tenue de la caisse.</p><ul class="techno"><li>Service client</li><li>Gestion du stress</li></ul></div></li>
+<li><p class="quand">Août 2022</p><div><h3>Adjointe administrative</h3>
+<p class="ou">Mairie de Mons-la-Trivalle</p>
+<p>Accueil du public et tâches administratives.</p><ul class="techno"><li>Administratif</li><li>Relations publiques</li></ul></div></li>
+</ol></div></section>
+<section class="savoirs"><div class="cadre">
+<h2>Compétences techniques</h2>
+<div class="skills-grid">
+<div class="skill-category">
+<h3>Développement &amp; BDD</h3>
+<ul class="techno">
+<li>Java</li>
+<li>PHP</li>
+<li>JavaScript</li>
+<li>HTML5</li>
+<li>CSS3</li>
+<li>MySQL</li>
+<li>Oracle SQL</li>
+</ul>
+</div>
+<div class="skill-category">
+<h3>Outils &amp; méthodes</h3>
+<ul class="techno">
+<li>Git</li>
+<li>Méthodes agiles</li>
+<li>Gestion de projet</li>
+<li>Analyse de données</li>
+</ul>
+</div>
+<div class="skill-category">
+<h3>Savoir-être &amp; langues</h3>
+<ul class="techno">
+<li>Autonomie</li>
+<li>Travail en équipe</li>
+<li>Service client</li>
+<li>Anglais (professionnel)</li>
+<li>Espagnol (notions)</li>
+</ul>
+</div>
+</div>
+</div></section>
 </main>
-
-<footer class="footer">
-    <div class="container">
-        <p>🌸 &copy; 2026 Chloé Larcher-Hachez — Portfolio</p>
-        <div class="social-links">
-            <a href="https://linkedin.com/in/chloe-larcher-hachez">LinkedIn</a>
-            <a href="https://github.com/chloe405">GitHub</a>
-        </div>
-    </div>
+<footer class="pied">
+  <div class="cadre">
+    <p>&copy; 2026 Chloé Larcher-Hachez, Portfolio</p>
+    <ul>
+      <li><a href="mailto:chloe.larcherhachez@yahoo.com">Email</a></li>
+      <li><a href="https://linkedin.com/in/chloe-larcher-hachez">LinkedIn</a></li>
+      <li><a href="https://github.com/chloe405">GitHub</a></li>
+      <li><a href="assets/docs/cv_chloe_larcher_hachez.pdf" download>CV (PDF)</a></li>
+    </ul>
+  </div>
 </footer>
-
-<script src="js/script.js"></script>
+<script src="js/script.js" defer></script>
 </body>
 </html>

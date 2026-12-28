@@ -1,128 +1,132 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Stage — Chloé Larcher</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stage — Chloé Larcher</title>
+<meta name="description" content="Portfolio de Chloé Larcher-Hachez, étudiante en BUT Informatique à l’IUT de Montpellier-Sète : projets, stage, compétences et contact.">
+<meta name="theme-color" content="#12372a">
+<link rel="icon" href="assets/plantes/feuille.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <div class="cadre">
+    <a class="marque" href="index.html">Chloé Larcher</a>
+    <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Navigation principale">
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="about.html">À propos</a></li>
+      <li><a href="index.html#projects">Projets</a></li>
+      <li><a href="stage.html" aria-current="page">Stage</a></li>
+      <li><a href="competences.html">Compétences BUT</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    </nav>
+  </div>
+</header>
+<main id="contenu">
+<header class="entete">
+<div class="cadre">
+<div class="entete-texte">
+<nav class="fil" aria-label="Fil d’Ariane"><a href="index.html">Accueil</a> / <span aria-current="page">Stage</span></nav>
+<h1>Analyse de mon stage chez SARL DBC</h1>
+<p class="chapo">Stage de développement web de 8 semaines, réalisé d’avril à juin 2026</p>
 
-<nav class="navbar" id="navbar">
-    <div class="nav-container container">
-        <div class="nav-logo"><a href="index.html">C.LARCHER</a></div>
-        <nav class="nav-menu" id="navMenu">
-            <a href="index.html" class="nav-link"><i class="fas fa-home"></i><span>Accueil</span></a>
-            <a href="about.html" class="nav-link"><i class="fas fa-user"></i><span>À propos</span></a>
-            <a href="index.html#projects" class="nav-link"><i class="fas fa-briefcase"></i><span>Projets</span></a>
-            <a href="stage.html" class="nav-link active" aria-current="page"><i class="fas fa-building"></i><span>Stage</span></a>
-            <a href="competences.html" class="nav-link"><i class="fas fa-graduation-cap"></i><span>Compétences BUT</span></a>
-            <a href="index.html#contact" class="nav-link"><i class="fas fa-envelope"></i><span>Contact</span></a>
-        </nav>
-        <button class="hamburger" id="hamburgerBtn" aria-label="Menu" aria-expanded="false">
-            <span class="hamburger-line"></span>
-            <span class="hamburger-line"></span>
-            <span class="hamburger-line"></span>
-        </button>
-    </div>
-    <div class="mobile-overlay" id="mobileOverlay"></div>
-</nav>
-
-<main class="about-page">
-<div class="container">
-<div class="project-header">
-    <h1>Analyse de mon stage chez SARL DBC</h1>
-    <p class="project-subtitle">Stage de développement web de 8 semaines, réalisé d’avril à juin 2026</p>
-    <div class="project-meta">
-        <div class="meta-item"><strong>Entreprise</strong><span>SARL DBC</span></div>
-        <div class="meta-item"><strong>Mission principale</strong><span>Développement et administration web</span></div>
-        <div class="meta-item"><strong>Modalité</strong><span>Autonomie encadrée et échanges avec le client</span></div>
-    </div>
 </div>
-
-<section class="experience">
-<h2>Contexte et missions</h2>
-<div class="timeline-content">
-<p>SARL DBC accompagne des structures locales dans leurs besoins numériques. Pendant les huit semaines de stage, j’ai participé à la refonte du site de VTC LDES et au développement de l’interface d’administration du studio Yoga Darshan. Ces missions ont demandé d’identifier les besoins, de comprendre les usages existants et de proposer des solutions adaptées à des utilisateurs non informaticiens.</p>
-<p>Pour Yoga Darshan, j’ai réalisé en grande partie seule l’outil d’administration : gestion des actualités, organisation des menus rapides, enrichissement des contenus et gestion des images. Pour LDES, j’ai contribué à moderniser la présentation du service afin d’améliorer sa lisibilité sur les différents écrans.</p>
+<img class="entete-plante" src="assets/plantes/romarin.svg" alt="">
+<dl class="fiche"><div><dt>Entreprise</dt><dd>SARL DBC</dd></div><div><dt>Mission principale</dt><dd>Développement et administration web</dd></div><div><dt>Modalité</dt><dd>Autonomie encadrée et échanges avec le client</dd></div></dl>
+</div>
+</header>
+<div class="cadre lecture">
+<nav class="sommaire" aria-label="Sommaire de la page"><p>Sur cette page</p><ul><li><a href="#section-1">Contexte et missions</a></li>
+<li><a href="#section-2">Travail réalisé : application Yoga Darshan</a></li>
+<li><a href="#section-3">Compétences développées dans le BUT</a></li>
+<li><a href="#section-4">Preuves et traces pertinentes</a></li>
+<li><a href="#section-5">Analyse de l’expérience — lien avec le PPP</a></li></ul></nav>
+<div class="corps">
+<section>
+<h2 id="section-1">Contexte et missions</h2>
+<div>
+<p>SARL DBC accompagne des structures locales dans leurs besoins numériques. Pendant les huit semaines de stage, j’ai participé à la refonte du site de VTC LDES et au développement de l’interface d’administration du studio Yoga Darshan. Il fallait comprendre les besoins et les habitudes des clients, puis proposer des outils utilisables par des personnes qui ne sont pas informaticiennes.</p>
+<p>Pour Yoga Darshan, j’ai réalisé en grande partie seule l’outil d’administration : gestion des actualités, organisation des menus rapides, enrichissement des contenus et gestion des images. Pour LDES, j’ai participé à la refonte de la présentation du service, pour qu’elle soit plus lisible sur les différents écrans.</p>
 </div>
 </section>
-
-<section class="experience">
-<h2>Travail réalisé : application Yoga Darshan</h2>
-<div class="timeline-content">
+<section>
+<h2 id="section-2">Travail réalisé : application Yoga Darshan</h2>
+<div>
 <p>La solution associe une partie publique développée en PHP à une interface d’administration connectée à MySQL. L’organisation suit une logique inspirée du modèle MVC : les données sont isolées de l’affichage, les requêtes utilisent MySQLi et les contenus sont enrichis avec CKEditor. La bibliothèque GD est utilisée pour convertir les images au format WebP et réduire leur poids.</p>
-<p>J’ai également développé des actions AJAX pour réordonner les actualités et les menus rapides par glisser-déposer. Chaque nouvel ordre est enregistré dans la base, puis repris lors des visites suivantes. Enfin, des migrations SQL ont permis d’adapter le modèle de données, notamment en rattachant les couleurs aux types de fond plutôt qu’à chaque page.</p>
+<p>J’ai aussi créé un éditeur « What You See Is What You Get » qui permettait de modifier certaines parties du site à partir d’une base de mise en page existante. Il donnait accès aux contenus éditables dans une interface d’administration, tout en conservant la structure, les styles et les composants définis pour Yoga Darshan. Le personnel n’avait donc pas à toucher au code HTML ou PHP.</p>
+<p>J’ai ensuite développé des actions AJAX pour réordonner les actualités et les menus rapides par glisser-déposer. Chaque nouvel ordre est enregistré dans la base, puis repris lors des visites suivantes. Enfin, des migrations SQL ont permis d’adapter le modèle de données, notamment en rattachant les couleurs aux types de fond plutôt qu’à chaque page.</p>
 </div>
 </section>
-
-<section class="experience">
-<h2>Compétences développées dans le BUT</h2>
+<section>
+<h2 id="section-3">Compétences développées dans le BUT</h2>
 <div class="skills-grid">
-<div class="skill-category"><h3>C1 — Réaliser</h3><p>Conception d’une fonctionnalité complète, depuis le besoin jusqu’à l’interface d’administration, la logique PHP et la base MySQL.</p></div>
-<div class="skill-category"><h3>C4 — Gérer des données</h3><p>Évolution du schéma relationnel, migrations SQL, intégrité des données et optimisation du stockage des images.</p></div>
-<div class="skill-category"><h3>C5 — Conduire un projet</h3><p>Découpage des tâches, priorisation des corrections, suivi du travail réalisé et adaptation à partir des retours rencontrés.</p></div>
-<div class="skill-category"><h3>C6 — Collaborer</h3><p>Présentations régulières de l’avancement, prise en compte des besoins du client et échanges pour ajuster les solutions.</p></div>
+<div class="skill-category"><h3>C1 — Réaliser</h3><p>J’ai suivi une fonctionnalité du besoin de départ jusqu’au résultat : éditeur WYSIWYG, interface d’administration, code PHP et base MySQL.</p></div>
+<div class="skill-category"><h3>C4 — Gérer des données</h3><p>J’ai fait évoluer le schéma de la base avec des migrations SQL et réduit le poids des images stockées.</p></div>
+<div class="skill-category"><h3>C5 — Conduire un projet</h3><p>J’ai découpé mon travail en tâches, choisi quoi corriger en premier et ajusté selon les retours.</p></div>
+<div class="skill-category"><h3>C6 — Collaborer</h3><p>Je présentais régulièrement mon avancement et j’échangeais avec le client pour ajuster ce que je faisais.</p></div>
 </div>
 </section>
-
-<section class="experience">
-<h2>Preuves et traces pertinentes</h2>
-<div class="timeline-content">
+<section>
+<h2 id="section-4">Preuves et traces pertinentes</h2>
+<div>
 <h3>Trace 1 — Architecture technique</h3>
 <p>La solution est organisée autour d’un navigateur, d’un serveur PHP, d’un serveur MySQL et de services annexes pour l’édition du texte et le traitement des images.</p>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:.8rem;margin:1rem 0">
-<div class="skill-category" style="text-align:center"><strong>Navigateur</strong><br><span>Interface publique et administration</span></div>
-<div class="skill-category" style="text-align:center"><strong>PHP</strong><br><span>Contrôle, requêtes et logique métier</span></div>
-<div class="skill-category" style="text-align:center"><strong>MySQL</strong><br><span>Contenus, menus, types et migrations</span></div>
-<div class="skill-category" style="text-align:center"><strong>CKEditor + GD</strong><br><span>Édition riche et images WebP</span></div>
-</div>
-<p><strong>Interprétation :</strong> cette organisation sépare les responsabilités, permet de faire évoluer les contenus sans modifier le code et prouve la maîtrise du développement full-stack.</p>
-
-<h3 style="margin-top:1.5rem">Trace 2 — Évolution du modèle de données</h3>
+<ul class="schema"><li><strong>Navigateur</strong><span>Interface publique et administration</span></li>
+<li><strong>PHP</strong><span>Contrôle, requêtes et logique métier</span></li>
+<li><strong>MySQL</strong><span>Contenus, menus, types et migrations</span></li>
+<li><strong>CKEditor + GD</strong><span>Édition riche et images WebP</span></li>
+</ul>
+<p><strong>Interprétation :</strong> chaque partie a son rôle, et les contenus peuvent changer sans modifier le code. J’ai travaillé à la fois sur l’affichage, le code serveur et la base de données.</p>
+<h3>Trace 2 — Évolution du modèle de données</h3>
 <p>Avant la modification, les propriétés visuelles étaient dupliquées au niveau des pages. J’ai regroupé certaines caractéristiques avec les types de fond afin d’éviter la duplication et de centraliser les couleurs.</p>
-<p><strong>Résultat :</strong> maintenance simplifiée, cohérence visuelle renforcée et modification possible depuis un emplacement unique.</p>
-
-<h3 style="margin-top:1.5rem">Trace 3 — Réordonnancement AJAX</h3>
-<p>Le glisser-déposer permet à l’administrateur de modifier l’ordre des éléments sans intervenir dans le code. Une requête AJAX transmet les nouvelles positions au serveur, qui les sauvegarde dans MySQL.</p>
-<p><strong>Interprétation :</strong> cette fonctionnalité associe ergonomie, persistance des données et gestion asynchrone. Elle prouve ma capacité à relier une interaction utilisateur à une logique serveur et une base de données.</p>
-
-<h3 style="margin-top:1.5rem">Trace 4 — Captures recommandées</h3>
-<p>Les captures à conserver dans le dossier de stage sont l’interface d’administration des actualités, l’outil de réorganisation des menus et la page publique avant/après la refonte LDES. Elles doivent être anonymisées et accompagnées d’une légende expliquant la compétence démontrée.</p>
+<p><strong>Résultat :</strong> une couleur se modifie à un seul endroit, et les pages restent cohérentes entre elles.</p>
+<h3>Trace 3 — Captures des réalisations publiques</h3>
+<div class="planche"><figure><a class="agrandir" href="assets/images/web/accueil-yogaDarshan.jpg"><img src="assets/images/web/accueil-yogaDarshan.jpg" width="1600" height="568" alt="Yoga Darshan : page d’accueil présentant les activités du studio. J’y ai travaillé sur l’intégration responsive, les contenus et l’identité visuelle." loading="lazy"></a><figcaption><strong>Yoga Darshan :</strong> page d’accueil présentant les activités du studio. J’y ai travaillé sur l’intégration responsive, les contenus et l’identité visuelle.</figcaption></figure>
+<figure><a class="agrandir" href="assets/images/web/accueil_ldes.jpg"><img src="assets/images/web/accueil_ldes.jpg" width="1600" height="574" alt="LDES : page d’accueil du site de transport VTC. On y voit la nouvelle interface et la présentation des services, prévue pour ordinateur et mobile." loading="lazy"></a><figcaption><strong>LDES :</strong> page d’accueil du site de transport VTC. On y voit la nouvelle interface et la présentation des services, prévue pour ordinateur et mobile.</figcaption></figure></div>
+<p><strong>Interprétation :</strong> ces deux captures montrent les interfaces livrées pendant le stage. J’ai dû partir de demandes visuelles, intégrer les contenus et adapter les pages aux visiteurs. Pour Yoga Darshan, j’ai aussi séparé le contenu modifiable de sa mise en forme, pour que le site puisse être mis à jour sans toucher au code.</p>
+<h3>Trace 4 — Extrait de code</h3>
+<p>Je ne peux plus joindre d’extrait de code de ce stage : je n’ai plus accès au dépôt, aux fichiers sources ni à l’environnement de développement utilisés chez SARL DBC. J’y ai écrit des fonctionnalités PHP reliées à MySQL, des actions AJAX pour enregistrer l’ordre d’affichage et des scripts de migration de la base.</p>
+<p><strong>Précaution :</strong> sans le code, je ne peux pas montrer directement la partie technique. Les captures ci-dessus sont les traces qu’il me reste, et j’explique à côté ce que j’ai fait.</p>
 </div>
 </section>
-
-<section class="experience">
-<h2>Analyse de l’expérience — lien avec le PPP</h2>
-<div class="timeline-content">
+<section>
+<h2 id="section-5">Analyse de l’expérience — lien avec le PPP</h2>
+<div>
 <h3>Difficultés rencontrées</h3>
-<p>Le principal défi a été de corriger des fonctionnalités sans disposer de tests automatisés existants. Après une modification, je vérifiais les différents parcours concernés, puis je corrigeais les erreurs observées. Cette démarche m’a appris à isoler les causes, à tester progressivement les changements et à documenter les points sensibles.</p>
+<p>Le plus difficile a été de corriger des fonctionnalités sans tests automatisés. Après chaque modification, je refaisais à la main les parcours concernés et je corrigeais ce qui ne marchait plus. J’ai appris à chercher la vraie cause d’un bug, à avancer par petits changements et à noter les points sensibles.</p>
 <h3>Ce que j’ai appris sur moi</h3>
-<p>J’ai confirmé mon autonomie, ma persévérance et ma capacité à apprendre rapidement. J’ai également appris à solliciter des précisions lorsque les besoins du client restaient ambigus, plutôt que de prendre des décisions potentiellement hors sujet.</p>
+<p>J’ai vu que je pouvais avancer seule sur un projet, même quand je bloquais un moment. J’ai aussi appris à demander des précisions quand le besoin du client n’était pas clair, plutôt que de décider dans mon coin et de tomber à côté.</p>
 <h3>Ce que j’ai appris sur le métier</h3>
-<p>Le développement professionnel ne consiste pas seulement à écrire du code : il faut comprendre les usages, respecter les contraintes du système existant, présenter les choix techniques simplement et prévoir la maintenance.</p>
+<p>Écrire du code n’est qu’une partie du travail : il faut aussi comprendre comment les gens utilisent le site, faire avec l’existant, expliquer ses choix simplement et penser à la maintenance.</p>
 <h3>Axes d’amélioration</h3>
-<p>J’aurais davantage sécurisé les évolutions par des tests automatisés et une checklist de recette. À l’avenir, je veux mieux séparer les couches applicatives, documenter les API et réaliser des validations régulières avec les utilisateurs.</p>
+<p>Si c’était à refaire, j’ajouterais des tests automatisés et une liste de vérifications avant chaque livraison. Je veux aussi mieux séparer les couches de l’application, documenter les API et faire valider plus souvent par les utilisateurs. Et surtout, utiliser un outil de versioning.</p>
 <h3>Lien avec mon projet professionnel</h3>
-<p>Cette expérience confirme mon souhait de devenir développeuse full-stack. Elle a renforcé mon intérêt pour les applications qui servent réellement les utilisateurs et ma volonté de poursuivre avec une formation mêlant développement, gestion et responsabilité numérique.</p>
+<p>Ce stage m’a confirmé que je voulais rester dans le développement. J’ai aimé travailler sur des outils dont quelqu’un se sert vraiment, et j’ai envie de continuer avec une formation qui mêle développement, gestion et responsabilité numérique.</p>
 </div>
 </section>
+
+</div>
 </div>
 </main>
-
-<footer class="footer">
-    <div class="container">
-        <p>🌸 &copy; 2026 Chloé Larcher-Hachez — Portfolio</p>
-        <div class="social-links">
-            <a href="https://linkedin.com/in/chloe-larcher-hachez">LinkedIn</a>
-            <a href="https://github.com/chloe405">GitHub</a>
-        </div>
-    </div>
+<footer class="pied">
+  <div class="cadre">
+    <p>&copy; 2026 Chloé Larcher-Hachez, Portfolio</p>
+    <ul>
+      <li><a href="mailto:chloe.larcherhachez@yahoo.com">Email</a></li>
+      <li><a href="https://linkedin.com/in/chloe-larcher-hachez">LinkedIn</a></li>
+      <li><a href="https://github.com/chloe405">GitHub</a></li>
+      <li><a href="assets/docs/cv_chloe_larcher_hachez.pdf" download>CV (PDF)</a></li>
+    </ul>
+  </div>
 </footer>
-
-<script src="js/script.js"></script>
+<script src="js/script.js" defer></script>
 </body>
 </html>

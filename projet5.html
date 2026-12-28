@@ -1,392 +1,208 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nuit de l’Info 2025 | Chloé Larcher</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        .competence-badge {
-            display: inline-block;
-            background: #e74c3c;
-            color: white;
-            padding: 4px 12px;
-            border-radius: 20px;
-            font-size: 0.9rem;
-            margin: 5px 5px 5px 0;
-            text-decoration: none;
-            transition: background 0.3s;
-        }
-
-        .competence-badge:hover {
-            background: #c0392b;
-            text-decoration: none;
-        }
-
-        .but-competences {
-            background: #fef5f5;
-            border-radius: 10px;
-            padding: 25px;
-            margin: 30px 0;
-            border-left: 4px solid #e74c3c;
-        }
-
-        .competence-details {
-            margin-top: 15px;
-        }
-
-        .competence-item {
-            margin-bottom: 20px;
-            padding-bottom: 15px;
-            border-bottom: 1px solid #f0e0e0;
-        }
-
-        .competence-item:last-child {
-            border-bottom: none;
-        }
-
-        .feature-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 20px;
-            margin: 20px 0;
-        }
-
-        .feature-card {
-            background: white;
-            padding: 20px;
-            border-radius: 8px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-            transition: transform 0.3s;
-        }
-
-        .feature-card:hover {
-            transform: translateY(-5px);
-        }
-
-        .feature-icon {
-            background: #e74c3c;
-            color: white;
-            width: 50px;
-            height: 50px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-bottom: 15px;
-            font-size: 1.5rem;
-        }
-
-        .result-item {
-            text-align: center;
-            padding: 20px;
-            background: white;
-            border-radius: 10px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-        }
-
-        .result-number {
-            font-size: 2.5rem;
-            font-weight: bold;
-            color: #e74c3c;
-            margin-bottom: 5px;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nuit de l’Info 2025 | Chloé Larcher</title>
+<meta name="description" content="Portfolio de Chloé Larcher-Hachez, étudiante en BUT Informatique à l’IUT de Montpellier-Sète : projets, stage, compétences et contact.">
+<meta name="theme-color" content="#12372a">
+<link rel="icon" href="assets/plantes/feuille.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<nav class="navbar">
-    <div class="nav-container">
-        <div class="nav-logo">
-            <a href="index.html">C.LARCHER</a>
-        </div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <div class="cadre">
+    <a class="marque" href="index.html">Chloé Larcher</a>
+    <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Navigation principale">
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="about.html">À propos</a></li>
+      <li><a href="index.html#projects" aria-current="page">Projets</a></li>
+      <li><a href="stage.html">Stage</a></li>
+      <li><a href="competences.html">Compétences BUT</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    </nav>
+  </div>
+</header>
+<main id="contenu">
+<header class="entete">
+<div class="cadre">
+<div class="entete-texte">
+<nav class="fil" aria-label="Fil d’Ariane"><a href="index.html">Accueil</a> / <a href="index.html#projects">Projets</a> / <span aria-current="page">Nuit de l’info 2025</span></nav>
+<h1>Template React + Strapi</h1>
+<p class="chapo">Une application web avec React pour l’interface et Strapi, un CMS headless, pour gérer le contenu</p>
+<div class="etiquettes"><p>Compétences BUT</p><ul><li><a href="competences.html#realiser">C1 : Réaliser</a></li><li><a href="competences.html#gerer-donnees">C4 : Gérer des données</a></li><li><a href="competences.html#conduire">C5 : Conduire un projet</a></li><li><a href="competences.html#collaborer">C6 : Collaborer</a></li></ul></div>
+</div>
+<img class="entete-plante" src="assets/plantes/mimosa.svg" alt="">
+<dl class="fiche"><div><dt>Contexte</dt><dd>Projet académique basé sur un template React relié à une API Strapi</dd></div><div><dt>Date</dt><dd>Décembre 2025 — Nuit de l’Info 2025</dd></div><div><dt>Catégorie</dt><dd>Développement Web Full-Stack</dd></div><div><dt>Équipe</dt><dd>Travail collaboratif pendant le hackathon</dd></div></dl>
+</div>
+</header>
+<div class="cadre lecture">
+<nav class="sommaire" aria-label="Sommaire de la page"><p>Sur cette page</p><ul><li><a href="#section-1">Traces du projet</a></li>
+<li><a href="#section-2">Liens avec les Compétences du BUT</a></li>
+<li><a href="#section-3">Fonctionnalités Principales</a></li>
+<li><a href="#section-4">Défis Techniques Relevés</a></li>
+<li><a href="#section-5">Stack Technologique</a></li>
+<li><a href="#section-6">Apprentissages Clés</a></li></ul></nav>
+<div class="corps">
+<section class="traces n1">
+<h2 id="section-1">Traces du projet</h2>
+<div class="planche"><figure><a class="agrandir" href="assets/images/web/nuitInfo2025.jpg"><img src="assets/images/web/nuitInfo2025.jpg" width="1024" height="1024" alt="Badge de participation à la Nuit de l’Info, édition 2025." loading="lazy"></a><figcaption>Badge de participation à la Nuit de l’Info, édition 2025.</figcaption></figure></div></section>
+<section class="but-competences">
+<h2 id="section-2">Liens avec les Compétences du BUT</h2>
+<p>
+Voici les compétences du BUT que j’ai mises en pratique, surtout en reliant une interface web à un système de gestion de contenu.
+</p>
+<div class="competence-details">
+<div class="competence-item">
+<h3><a href="competences.html#realiser">C1 : Réaliser un développement d’application</a></h3>
+<p><strong>Niveau atteint :</strong> Développer une application web fonctionnelle et responsive.</p>
+<ul>
+<li>Développement de composants React réutilisables.</li>
+<li>Intégration des données provenant de Strapi via API REST.</li>
+<li>Adaptation de l’interface à différents formats d’écran.</li>
+</ul>
+</div>
+<div class="competence-item">
+<h3><a href="competences.html#gerer-donnees">C4 : Gérer des données de l’information</a></h3>
+<p><strong>Niveau atteint :</strong> Structurer et exploiter des données dans une application web.</p>
+<ul>
+<li>Consommation de données depuis une API Strapi.</li>
+<li>Affichage dynamique de contenus dans l’interface.</li>
+<li>Gestion des relations entre types de contenus.</li>
+</ul>
+</div>
+<div class="competence-item">
+<h3><a href="competences.html#conduire">C5 : Conduire un projet</a></h3>
+<p><strong>Niveau atteint :</strong> Organiser le développement d’un projet web.</p>
+<ul>
+<li>Organisation du projet en composants et pages.</li>
+<li>Suivi de l’intégration front-end / back-end.</li>
+<li>Tests et ajustements de l’application.</li>
+</ul>
+</div>
+<div class="competence-item">
+<h3><a href="competences.html#collaborer">C6 : Collaborer au sein d’une équipe informatique</a></h3>
+<p><strong>Niveau atteint :</strong> Travailler dans un environnement de projet structuré.</p>
+<ul>
+<li>Utilisation de Git pour le versioning du code.</li>
+<li>Gestion des fichiers et des composants dans une architecture commune.</li>
+<li>Coordination entre front-end React et back-end Strapi.</li>
+</ul>
+</div>
+</div>
+</section>
+<div class="project-overview">
+<h2 id="section-3">Fonctionnalités Principales</h2>
+<div class="feature-grid">
+<div class="feature-card">
+<h3>Interface React</h3>
+<p>Une interface qui s’adapte à la taille de l’écran.</p>
+</div>
+<div class="feature-card">
+<h3>Contenu dynamique</h3>
+<p>Affichage des données récupérées depuis Strapi via une API REST.</p>
+</div>
+<div class="feature-card">
+<h3>Architecture modulaire</h3>
+<p>Organisation du projet en composants, pages et services pour faciliter la maintenance.</p>
+</div>
+</div>
+</div>
+<div class="project-challenge">
+<h2 id="section-4">Défis Techniques Relevés</h2>
+<div class="challenges-grid">
+<div class="challenge-card">
+<h3>Communication avec l’API</h3>
+<p>Récupérer les données de Strapi et les afficher.</p>
+<ul>
+<li>Gestion des appels HTTP.</li>
+<li>Traitement des réponses JSON.</li>
+<li>Gestion des états de chargement et d’erreur.</li>
+</ul>
+</div>
+<div class="challenge-card">
+<h3>Responsive design</h3>
+<p>Adapter la mise en page aux différents écrans.</p>
+<ul>
+<li>Utilisation de grilles et de composants adaptatifs.</li>
+<li>Optimisation de l’affichage mobile.</li>
+</ul>
+</div>
+<div class="challenge-card">
+<h3>Réutilisation des composants</h3>
+<p>Découper le code en composants React pour ne pas se répéter.</p>
+<ul>
+<li>Séparation des responsabilités.</li>
+<li>Composants réutilisables pour les listes, cartes et formulaires.</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="project-tech">
+<h2 id="section-5">Stack Technologique</h2>
+<div class="tech-stack">
+<div class="tech-category">
+<h3>Frontend</h3>
+<ul>
+<li><strong>React</strong> - Interface utilisateur</li>
+<li><strong>HTML5 / CSS3</strong> - Structure et style</li>
+<li><strong>JavaScript</strong> - Logique dynamique</li>
+</ul>
+</div>
+<div class="tech-category">
+<h3>Backend</h3>
+<ul>
+<li><strong>Strapi</strong> - CMS headless et API</li>
+<li><strong>API REST</strong> - Échange de données</li>
+<li><strong>Git</strong> - Versioning</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="project-learnings">
+<h2 id="section-6">Apprentissages Clés</h2>
+<div class="learnings-list">
+<div class="learning-item">
+<h3>Architecture frontend/back-end</h3>
+<p>J’ai compris comment fonctionne une application où l’interface (React) et le contenu (Strapi) sont séparés.</p>
+</div>
+<div class="learning-item">
+<h3>Gestion de contenu</h3>
+<p>J’ai découvert ce qu’est un CMS headless : on y crée le contenu, puis on le récupère par une API.</p>
+</div>
+<div class="learning-item">
+<h3>Développement modulaire</h3>
+<p>J’ai appris à construire des pages avec des composants réutilisables.</p>
+</div>
+<div class="learning-item">
+<h3>Travail d’équipe et méthode</h3>
+<p>En hackathon, il faut se répartir le travail vite et assembler les morceaux au fur et à mesure.</p>
+</div>
+</div>
+</div>
 
-        <nav class="nav-menu" id="navMenu">
-            <a href="index.html" class="nav-link">
-                <i class="fas fa-home"></i>
-                <span>Accueil</span>
-            </a>
-            <a href="about.html" class="nav-link">
-                <i class="fas fa-user"></i>
-                <span>À propos</span>
-            </a>
-            <a href="index.html#projects" class="nav-link active">
-                <i class="fas fa-briefcase"></i>
-                <span>Projets</span>
-            </a>
-            <a href="stage.html" class="nav-link"><i class="fas fa-building"></i><span>Stage</span></a>
-            <a href="competences.html" class="nav-link">
-                <i class="fas fa-graduation-cap"></i>
-                <span>Compétences BUT</span>
-            </a>
-            <a href="index.html#contact" class="nav-link">
-                <i class="fas fa-envelope"></i>
-                <span>Contact</span>
-            </a>
-        </nav>
-
-        <button class="hamburger" id="hamburgerBtn" aria-label="Menu" aria-expanded="false">
-            <span class="hamburger-line"></span>
-            <span class="hamburger-line"></span>
-            <span class="hamburger-line"></span>
-        </button>
-    </div>
-
-    <div class="mobile-overlay" id="mobileOverlay"></div>
-</nav>
-
-<main class="project-detail">
-    <div class="container">
-        <article class="project-article">
-            <header class="project-header">
-                <div class="breadcrumb">
-                    <a href="index.html">Accueil</a> / <a href="index.html#projects">Projets</a> / <span>React + Strapi</span>
-                </div>
-                <h1>Template React + Strapi</h1>
-                <p class="project-subtitle">
-                    Application web développée avec React côté front-end et Strapi comme back-end headless CMS pour gérer et afficher du contenu dynamique.
-                </p>
-                <div class="project-meta">
-                    <div class="meta-item">
-                        <strong><i class="fas fa-user-tie"></i> Contexte :</strong>
-                        <span>Projet académique basé sur un template React relié à une API Strapi</span>
-                    </div>
-                    <div class="meta-item">
-                        <strong><i class="fas fa-calendar"></i> Date :</strong>
-                        <span>Décembre 2025 — Nuit de l’Info 2025</span>
-                    </div>
-                    <div class="meta-item">
-                        <strong><i class="fas fa-tag"></i> Catégorie :</strong>
-                        <span>Développement Web Full-Stack</span>
-                    </div>
-                    <div class="meta-item">
-                        <strong><i class="fas fa-users"></i> Équipe :</strong>
-                        <span>Travail collaboratif pendant le hackathon</span>
-                    </div>
-                </div>
-
-                <div class="competence-tags">
-                    <strong><i class="fas fa-graduation-cap"></i> Compétences BUT :</strong><br>
-                    <a href="competences.html#realiser" class="competence-badge">C1 : Réaliser</a>
-                    <a href="competences.html#gerer-donnees" class="competence-badge">C4 : Gérer des données</a>
-                    <a href="competences.html#conduire" class="competence-badge">C5 : Conduire un projet</a>
-                    <a href="competences.html#collaborer" class="competence-badge">C6 : Collaborer</a>
-                </div>
-            </header>
-
-            
-
-            <div class="project-content">
-                <section class="but-competences">
-                    <h2><i class="fas fa-link"></i> Liens avec les Compétences du BUT</h2>
-                    <p>
-                        Ce projet m’a permis de mettre en pratique plusieurs compétences du BUT Informatique,
-                        notamment dans la réalisation d’une interface web moderne reliée à un système de gestion de contenu.
-                    </p>
-
-                    <div class="competence-details">
-                        <div class="competence-item">
-                            <h3><a href="competences.html#realiser" style="color: #e74c3c;">C1 : Réaliser un développement d’application</a></h3>
-                            <p><strong>Niveau atteint :</strong> Développer une application web fonctionnelle et responsive.</p>
-                            <ul>
-                                <li><i class="fas fa-check"></i> Développement de composants React réutilisables.</li>
-                                <li><i class="fas fa-check"></i> Intégration des données provenant de Strapi via API REST.</li>
-                                <li><i class="fas fa-check"></i> Adaptation de l’interface à différents formats d’écran.</li>
-                            </ul>
-                        </div>
-
-                        <div class="competence-item">
-                            <h3><a href="competences.html#gerer-donnees" style="color: #e74c3c;">C4 : Gérer des données de l’information</a></h3>
-                            <p><strong>Niveau atteint :</strong> Structurer et exploiter des données dans une application web.</p>
-                            <ul>
-                                <li><i class="fas fa-check"></i> Consommation de données depuis une API Strapi.</li>
-                                <li><i class="fas fa-check"></i> Affichage dynamique de contenus dans l’interface.</li>
-                                <li><i class="fas fa-check"></i> Gestion des relations entre types de contenus.</li>
-                            </ul>
-                        </div>
-
-                        <div class="competence-item">
-                            <h3><a href="competences.html#conduire" style="color: #e74c3c;">C5 : Conduire un projet</a></h3>
-                            <p><strong>Niveau atteint :</strong> Organiser le développement d’un projet web.</p>
-                            <ul>
-                                <li><i class="fas fa-check"></i> Organisation du projet en composants et pages.</li>
-                                <li><i class="fas fa-check"></i> Suivi de l’intégration front-end / back-end.</li>
-                                <li><i class="fas fa-check"></i> Tests et ajustements de l’application.</li>
-                            </ul>
-                        </div>
-
-                        <div class="competence-item">
-                            <h3><a href="competences.html#collaborer" style="color: #e74c3c;">C6 : Collaborer au sein d’une équipe informatique</a></h3>
-                            <p><strong>Niveau atteint :</strong> Travailler dans un environnement de projet structuré.</p>
-                            <ul>
-                                <li><i class="fas fa-check"></i> Utilisation de Git pour le versioning du code.</li>
-                                <li><i class="fas fa-check"></i> Gestion des fichiers et des composants dans une architecture commune.</li>
-                                <li><i class="fas fa-check"></i> Coordination entre front-end React et back-end Strapi.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </section>
-
-                <div class="project-overview">
-                    <h2><i class="fas fa-eye"></i> Fonctionnalités Principales</h2>
-
-                    <div class="feature-grid">
-                        <div class="feature-card">
-                            <div class="feature-icon">
-                                <i class="fas fa-desktop"></i>
-                            </div>
-                            <h3>Interface React moderne</h3>
-                            <p>Création d’une interface utilisateur claire, dynamique et responsive.</p>
-                        </div>
-
-                        <div class="feature-card">
-                            <div class="feature-icon">
-                                <i class="fas fa-database"></i>
-                            </div>
-                            <h3>Contenu dynamique</h3>
-                            <p>Affichage des données récupérées depuis Strapi via une API REST.</p>
-                        </div>
-
-                        <div class="feature-card">
-                            <div class="feature-icon">
-                                <i class="fas fa-layer-group"></i>
-                            </div>
-                            <h3>Architecture modulaire</h3>
-                            <p>Organisation du projet en composants, pages et services pour faciliter la maintenance.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-challenge">
-                    <h2><i class="fas fa-trophy"></i> Défis Techniques Relevés</h2>
-                    <div class="challenges-grid">
-                        <div class="challenge-card">
-                            <h3><i class="fas fa-sync-alt"></i> Communication avec l’API</h3>
-                            <p>Récupérer et afficher proprement les données fournies par Strapi.</p>
-                            <ul>
-                                <li>Gestion des appels HTTP.</li>
-                                <li>Traitement des réponses JSON.</li>
-                                <li>Gestion des états de chargement et d’erreur.</li>
-                            </ul>
-                        </div>
-
-                        <div class="challenge-card">
-                            <h3><i class="fas fa-mobile-alt"></i> Responsive design</h3>
-                            <p>Adapter l’interface à différents supports grâce à une mise en page flexible.</p>
-                            <ul>
-                                <li>Utilisation de grilles et de composants adaptatifs.</li>
-                                <li>Optimisation de l’affichage mobile.</li>
-                            </ul>
-                        </div>
-
-                        <div class="challenge-card">
-                            <h3><i class="fas fa-code"></i> Réutilisation des composants</h3>
-                            <p>Construire une base de code propre et maintenable grâce à React.</p>
-                            <ul>
-                                <li>Séparation des responsabilités.</li>
-                                <li>Composants réutilisables pour les listes, cartes et formulaires.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-tech">
-                    <h2><i class="fas fa-tools"></i> Stack Technologique</h2>
-                    <div class="tech-stack">
-                        <div class="tech-category">
-                            <h3><i class="fab fa-react"></i> Frontend</h3>
-                            <ul>
-                                <li><strong>React</strong> - Interface utilisateur</li>
-                                <li><strong>HTML5 / CSS3</strong> - Structure et style</li>
-                                <li><strong>JavaScript</strong> - Logique dynamique</li>
-                            </ul>
-                        </div>
-                        <div class="tech-category">
-                            <h3><i class="fas fa-server"></i> Backend</h3>
-                            <ul>
-                                <li><strong>Strapi</strong> - CMS headless et API</li>
-                                <li><strong>API REST</strong> - Échange de données</li>
-                                <li><strong>Git</strong> - Versioning</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-learnings">
-                    <h2><i class="fas fa-lightbulb"></i> Apprentissages Clés</h2>
-                    <div class="learnings-list">
-                        <div class="learning-item">
-                            <h3>Architecture frontend/back-end</h3>
-                            <p>Compréhension du fonctionnement d’une application séparant l’interface React et la gestion de contenu Strapi.</p>
-                        </div>
-                        <div class="learning-item">
-                            <h3>Gestion de contenu</h3>
-                            <p>Découverte d’un CMS headless permettant de créer, organiser et exposer des données via API.</p>
-                        </div>
-                        <div class="learning-item">
-                            <h3>Développement modulaire</h3>
-                            <p>Apprentissage de la construction d’une application maintenable à l’aide de composants réutilisables.</p>
-                        </div>
-                        <div class="learning-item">
-                            <h3>Travail d’équipe et méthode</h3>
-                            <p>Renforcement des pratiques de collaboration, d’intégration et d’organisation de projet web.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </article>
-    </div>
+</div>
+</div>
+<nav class="suite" aria-label="Autres projets"><div class="cadre"><a href="project6.html"><span>Projet précédent</span>Noodle</a><a href="index.html#projects"><span>Retour</span>Tous les projets</a><a href="project3.html"><span>Projet suivant</span>Application Web de Vote</a></div></nav>
 </main>
-
-<footer class="footer">
-    <div class="container">
-        <p>&copy; 2026 Chloé Larcher-Hachez — Portfolio</p>
-        <div class="social-links">
-            <a href="https://linkedin.com/in/chloe-larcher-hachez" aria-label="LinkedIn">LinkedIn</a>
-            <a href="https://github.com/chloe405" aria-label="GitHub">GitHub</a>
-        </div>
-    </div>
+<footer class="pied">
+  <div class="cadre">
+    <p>&copy; 2026 Chloé Larcher-Hachez, Portfolio</p>
+    <ul>
+      <li><a href="mailto:chloe.larcherhachez@yahoo.com">Email</a></li>
+      <li><a href="https://linkedin.com/in/chloe-larcher-hachez">LinkedIn</a></li>
+      <li><a href="https://github.com/chloe405">GitHub</a></li>
+      <li><a href="assets/docs/cv_chloe_larcher_hachez.pdf" download>CV (PDF)</a></li>
+    </ul>
+  </div>
 </footer>
-
-<script src="js/script.js"></script>
-<script>
-    document.addEventListener('DOMContentLoaded', function() {
-        const thumbs = document.querySelectorAll('.gallery-thumbs .thumb');
-        const mainImg = document.querySelector('.gallery-main .project-img');
-
-        thumbs.forEach(thumb => {
-            thumb.addEventListener('click', function() {
-                thumbs.forEach(t => t.classList.remove('active'));
-                this.classList.add('active');
-                if (mainImg) {
-                    mainImg.src = this.src;
-                    mainImg.alt = this.alt;
-                }
-            });
-        });
-
-        const animatedCards = document.querySelectorAll('.challenge-card, .feature-card, .learning-item');
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
-        };
-
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.style.opacity = '1';
-                    entry.target.style.transform = 'translateY(0)';
-                }
-            });
-        }, observerOptions);
-
-        animatedCards.forEach(card => {
-            card.style.opacity = '0';
-            card.style.transform = 'translateY(20px)';
-            card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
-            observer.observe(card);
-        });
-    });
-</script>
+<script src="js/script.js" defer></script>
 </body>
 </html>

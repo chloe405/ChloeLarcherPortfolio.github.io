@@ -1,204 +1,159 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Office du commerce et de l’artisanat | Chloé Larcher</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        .competence-badge { display: inline-block; background: #4a6fa5; color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.9rem; margin: 5px 5px 5px 0; text-decoration: none; transition: background 0.3s; }
-        .competence-badge:hover { background: #3a5a8c; text-decoration: none; }
-        .but-competences { background: #f8f9fa; border-radius: 10px; padding: 25px; margin: 30px 0; border-left: 4px solid #4a6fa5; }
-        .competence-details { margin-top: 15px; }
-        .competence-item { margin-bottom: 20px; padding-bottom: 15px; border-bottom: 1px solid #eaeaea; }
-        .competence-item:last-child { border-bottom: none; }
-        .competence-item h3 a { color: #4a6fa5; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Office du commerce et de l’artisanat | Chloé Larcher</title>
+<meta name="description" content="Portfolio de Chloé Larcher-Hachez, étudiante en BUT Informatique à l’IUT de Montpellier-Sète : projets, stage, compétences et contact.">
+<meta name="theme-color" content="#12372a">
+<link rel="icon" href="assets/plantes/feuille.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<nav class="navbar">
-    <div class="nav-container">
-        <div class="nav-logo"><a href="index.html">C.LARCHER</a></div>
-        <nav class="nav-menu" id="navMenu">
-            <a href="index.html" class="nav-link"><i class="fas fa-home"></i><span>Accueil</span></a>
-            <a href="about.html" class="nav-link"><i class="fas fa-user"></i><span>À propos</span></a>
-            <a href="index.html#projects" class="nav-link active"><i class="fas fa-briefcase"></i><span>Projets</span></a>
-            <a href="stage.html" class="nav-link"><i class="fas fa-building"></i><span>Stage</span></a>
-            <a href="competences.html" class="nav-link"><i class="fas fa-graduation-cap"></i><span>Compétences BUT</span></a>
-            <a href="index.html#contact" class="nav-link"><i class="fas fa-envelope"></i><span>Contact</span></a>
-        </nav>
-        <button class="hamburger" id="hamburgerBtn" aria-label="Menu" aria-expanded="false">
-            <span class="hamburger-line"></span>
-            <span class="hamburger-line"></span>
-            <span class="hamburger-line"></span>
-        </button>
-    </div>
-    <div class="mobile-overlay" id="mobileOverlay"></div>
-</nav>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="barre">
+  <div class="cadre">
+    <a class="marque" href="index.html">Chloé Larcher</a>
+    <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Navigation principale">
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="about.html">À propos</a></li>
+      <li><a href="index.html#projects" aria-current="page">Projets</a></li>
+      <li><a href="stage.html">Stage</a></li>
+      <li><a href="competences.html">Compétences BUT</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    </nav>
+  </div>
+</header>
+<main id="contenu">
+<header class="entete">
+<div class="cadre">
+<div class="entete-texte">
+<nav class="fil" aria-label="Fil d’Ariane"><a href="index.html">Accueil</a> / <a href="index.html#projects">Projets</a> / <span aria-current="page">Office du commerce et de l’artisanat</span></nav>
+<h1>Office du commerce et de l’artisanat</h1>
+<p class="chapo">Une plateforme web et mobile : site vitrine responsive, outil d’administration et application Android</p>
+<div class="etiquettes"><p>Compétences BUT</p><ul><li><a href="competences.html#realiser">C1 : Réaliser</a></li><li><a href="competences.html#optimiser">C2 : Optimiser</a></li><li><a href="competences.html#collaborer">C6 : Collaborer</a></li></ul></div>
+</div>
+<img class="entete-plante" src="assets/plantes/olivier.svg" alt="">
+<dl class="fiche"><div><dt>Période</dt><dd>BUT 3, semestre 5 — septembre 2026 à janvier 2027</dd></div><div><dt>Catégorie</dt><dd>SAÉ, développement web et mobile</dd></div><div><dt>Équipe</dt><dd>Projet en équipe</dd></div></dl>
+</div>
+</header>
+<div class="cadre lecture">
+<nav class="sommaire" aria-label="Sommaire de la page"><p>Sur cette page</p><ul><li><a href="#section-1">Traces du projet</a></li>
+<li><a href="#section-2">Aperçu du projet</a></li>
+<li><a href="#section-3">Liens avec les compétences du BUT</a></li>
+<li><a href="#section-4">Technologies</a></li>
+<li><a href="#section-5">Apprentissages</a></li></ul></nav>
+<div class="corps">
+<section class="traces n3">
+<h2 id="section-1">Traces du projet</h2>
+<div class="planche"><figure><a class="agrandir" href="assets/images/web/Accueil_Office.jpg"><img src="assets/images/web/Accueil_Office.jpg" width="1600" height="575" alt="Page d’accueil du site, réalisée à partir des maquettes du client." loading="lazy"></a><figcaption>Page d’accueil du site, réalisée à partir des maquettes du client.</figcaption></figure>
+<figure><a class="agrandir" href="assets/images/web/Accueil_BoostCommerce.jpg"><img src="assets/images/web/Accueil_BoostCommerce.jpg" width="1278" height="843" alt="Page d’accueil Boost Commerce : le parcours, les thématiques proposées et le public visé." loading="lazy"></a><figcaption>Page d’accueil Boost Commerce : le parcours, les thématiques proposées et le public visé.</figcaption></figure>
+<figure><a class="agrandir" href="assets/images/web/Formuliare_BoostCommerce.jpg"><img src="assets/images/web/Formuliare_BoostCommerce.jpg" width="1277" height="660" alt="Formulaire Boost Commerce, construit avec le système de formulaires génériques." loading="lazy"></a><figcaption>Formulaire Boost Commerce, construit avec le système de formulaires génériques.</figcaption></figure></div></section>
+<div class="project-overview">
+<h2 id="section-2">Aperçu du projet</h2>
+<p>La plateforme présente l’office en respectant sa charte graphique, sur ordinateur et sur mobile. Elle doit rester simple à administrer et pouvoir être dupliquée pour un autre office. Nous la réalisons à partir des maquettes du client, avec quelques modifications validées pour des raisons de faisabilité.</p>
+<div class="project-phase">
+<h3>Besoins à couvrir</h3>
+<ul>
+<li>Proposer des dispositifs d’accompagnement et gérer les commerces du territoire</li>
+<li>Mettre des ressources à disposition des communes</li>
+<li>Diffuser les actualités et les événements, suivre les demandes de contact</li>
+<li>Offrir des modules activables, des sauvegardes, une PWA et une version mobile</li>
+</ul>
+</div>
+<div class="project-phase">
+<h3>État actuel et axes de développement</h3>
+<p>Le groupe développe un éditeur WYSIWYG pour construire les pages. L’interface d’administration et l’application Android sont encore en évolution. Docker prépare le déploiement reproductible, tandis que l’authentification biométrique, le chatbot local, le référencement avancé, la mesure d’audience et l’analyse SonarQube sont les prochaines pistes à étudier.</p>
+</div>
+</div>
+<section class="but-competences">
+<h2 id="section-3">Liens avec les compétences du BUT</h2>
+<p>Compétences travaillées au niveau 3, dans le cadre du parcours <strong>RACDV</strong>. Les niveaux d’acquisition sont mon auto-évaluation à ce stade du projet.</p>
+<div class="competence-details">
+<div class="competence-item">
+<h3><a href="competences.html#realiser">C1 : Réaliser un développement d’application</a></h3>
+<ul>
+<li><strong>Choisir et implémenter les architectures adaptées (en cours d’acquisition) :</strong> backend Symfony, frontend React et application Android communiquant par une API. Le bandeau d’erreur permet de continuer à consulter le site quand l’API ne répond pas.</li>
+<li><strong>Faire évoluer une application existante (en cours d’acquisition) :</strong> reprise du système de formulaires génériques pour Boost Commerce, sans créer d’entité dédiée.</li>
+<li><strong>Intégrer des solutions en production (débutant) :</strong> la conteneurisation avec Docker prépare le déploiement et la duplication du site.</li>
+</ul>
+</div>
+<div class="competence-item">
+<h3><a href="competences.html#optimiser">C2 : Optimiser des applications</a></h3>
+<ul>
+<li><strong>Anticiper les résultats de métriques (débutant) :</strong> la mesure des performances est un de mes axes de progression.</li>
+<li><strong>Analyser un code existant (débutant) :</strong> l’analyse avec SonarQube doit permettre de repérer les défauts et de justifier les corrections.</li>
+<li><strong>Choisir des bibliothèques dédiées (en cours d’acquisition).</strong></li>
+</ul>
+</div>
+<div class="competence-item">
+<h3><a href="competences.html#collaborer">C6 : Collaborer au sein d’une équipe informatique</a></h3>
+<ul>
+<li><strong>Accompagner le management de projet (en cours d’acquisition).</strong></li>
+<li><strong>Guider la conduite du changement (débutant) :</strong> l’outil doit être simple à administrer pour le personnel de l’office.</li>
+<li><strong>Organiser et partager une veille numérique (débutant).</strong></li>
+</ul>
+</div>
+</div>
+</section>
+<div class="project-tech">
+<h2 id="section-4">Technologies</h2>
+<div class="tech-stack">
+<div class="tech-category">
+<h3>Backend</h3>
+<ul><li><strong>Symfony</strong> : API et fixtures</li></ul>
+</div>
+<div class="tech-category">
+<h3>Frontend et mobile</h3>
+<ul>
+<li><strong>React</strong> : interface web</li>
+<li><strong>Android</strong> : application mobile (en cours)</li>
+</ul>
+</div>
+<div class="tech-category">
+<h3>Outils</h3>
+<ul>
+<li><strong>Docker</strong> : déploiement reproductible</li>
+<li><strong>SonarQube</strong> : analyse du code (prévue)</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="project-learnings">
+<h2 id="section-5">Apprentissages</h2>
+<div class="learnings-list">
+<div class="learning-item">
+<h3>Ce que je mets en pratique</h3>
+<p>Le développement web avec Symfony et React, la conception de base de données et la gestion de projet.</p>
+</div>
+<div class="learning-item">
+<h3>Mes axes de progression</h3>
+<p>La mesure des performances, les tests, le déploiement en production et la veille.</p>
+</div>
+</div>
+</div>
 
-<main class="project-detail">
-    <div class="container">
-        <article class="project-article">
-            <header class="project-header">
-                <div class="breadcrumb">
-                    <a href="index.html">Accueil</a> / <a href="index.html#projects">Projets</a> / <span>Office du commerce</span>
-                </div>
-                <h1>Office du commerce et de l’artisanat</h1>
-                <p class="project-subtitle">Une plateforme web et mobile : site vitrine responsive, outil d’administration et application Android</p>
-                <div class="project-meta">
-                    <div class="meta-item">
-                        <strong><i class="fas fa-calendar"></i> Période :</strong>
-                        <span>BUT 3, semestre 5 — septembre 2025 à janvier 2026</span>
-                    </div>
-                    <div class="meta-item">
-                        <strong><i class="fas fa-tag"></i> Catégorie :</strong>
-                        <span>SAÉ, développement web et mobile</span>
-                    </div>
-                    <div class="meta-item">
-                        <strong><i class="fas fa-users"></i> Équipe :</strong>
-                        <span>Projet en équipe</span>
-                    </div>
-                </div>
-                <div class="competence-tags">
-                    <strong><i class="fas fa-graduation-cap"></i> Compétences BUT :</strong><br>
-                    <a href="competences.html#realiser" class="competence-badge">C1 : Réaliser</a>
-                    <a href="competences.html#optimiser" class="competence-badge">C2 : Optimiser</a>
-                    <a href="competences.html#collaborer" class="competence-badge">C6 : Collaborer</a>
-                </div>
-            </header>
-
-            <div class="project-gallery">
-                <div class="gallery-main">
-                    <img src="assets/images/Accueil_Office.png" alt="Page d’accueil du site" class="project-img">
-                </div>
-                <div class="gallery-thumbs">
-                    <img src="assets/images/Accueil_Office.png" alt="Page d’accueil du site" class="thumb active">
-                    <img src="assets/images/Accueil_BoostCommerce.png" alt="Page d’accueil Boost Commerce" class="thumb">
-                    <img src="assets/images/Formuliare_BoostCommerce.png" alt="Formulaire Boost Commerce" class="thumb">
-                </div>
-            </div>
-
-            <div class="project-content">
-                <div class="project-overview">
-                    <h2><i class="fas fa-eye"></i> Aperçu du projet</h2>
-                    <p>La plateforme présente l’office en respectant sa charte graphique, sur ordinateur et sur mobile. Elle doit rester simple à administrer et pouvoir être dupliquée pour un autre office. Nous la réalisons à partir des maquettes du client, avec quelques modifications validées pour des raisons de faisabilité.</p>
-
-                    <div class="project-phase">
-                        <h3><i class="fas fa-list-check"></i> Besoins à couvrir</h3>
-                        <ul>
-                            <li>Proposer des dispositifs d’accompagnement et gérer les commerces du territoire</li>
-                            <li>Mettre des ressources à disposition des communes</li>
-                            <li>Diffuser les actualités et les événements, suivre les demandes de contact</li>
-                            <li>Offrir des modules activables, des sauvegardes, une PWA et une version mobile</li>
-                        </ul>
-                    </div>
-
-                    <div class="project-phase">
-                        <h3><i class="fas fa-spinner"></i> État actuel et axes de développement</h3>
-                        <p>Le groupe développe un éditeur WYSIWYG pour construire les pages. L’interface d’administration et l’application Android sont encore en évolution. Docker prépare le déploiement reproductible, tandis que l’authentification biométrique, le chatbot local, le référencement avancé, la mesure d’audience et l’analyse SonarQube constituent les prochaines pistes à évaluer.</p>
-                    </div>
-                </div>
-
-                <section class="but-competences">
-                    <h2><i class="fas fa-link"></i> Liens avec les compétences du BUT</h2>
-                    <p>Compétences travaillées au niveau 3, dans le cadre du parcours <strong>RACDV</strong>. Les niveaux d’acquisition sont mon auto-évaluation à ce stade du projet.</p>
-                    <div class="competence-details">
-                        <div class="competence-item">
-                            <h3><a href="competences.html#realiser">C1 : Réaliser un développement d’application</a></h3>
-                            <ul>
-                                <li><strong>Choisir et implémenter les architectures adaptées (en cours d’acquisition) :</strong> backend Symfony, frontend React et application Android communiquant par une API. Le bandeau d’erreur permet de continuer à consulter le site quand l’API ne répond pas.</li>
-                                <li><strong>Faire évoluer une application existante (en cours d’acquisition) :</strong> reprise du système de formulaires génériques pour Boost Commerce, sans créer d’entité dédiée.</li>
-                                <li><strong>Intégrer des solutions en production (débutant) :</strong> la conteneurisation avec Docker prépare le déploiement et la duplication du site.</li>
-                            </ul>
-                        </div>
-                        <div class="competence-item">
-                            <h3><a href="competences.html#optimiser">C2 : Optimiser des applications</a></h3>
-                            <ul>
-                                <li><strong>Anticiper les résultats de métriques (débutant) :</strong> la mesure des performances est un de mes axes de progression.</li>
-                                <li><strong>Analyser un code existant (débutant) :</strong> l’analyse avec SonarQube doit permettre de repérer les défauts et de justifier les corrections.</li>
-                                <li><strong>Choisir des bibliothèques dédiées (en cours d’acquisition).</strong></li>
-                            </ul>
-                        </div>
-                        <div class="competence-item">
-                            <h3><a href="competences.html#collaborer">C6 : Collaborer au sein d’une équipe informatique</a></h3>
-                            <ul>
-                                <li><strong>Accompagner le management de projet (en cours d’acquisition).</strong></li>
-                                <li><strong>Guider la conduite du changement (débutant) :</strong> l’outil doit être simple à administrer pour le personnel de l’office.</li>
-                                <li><strong>Organiser et partager une veille numérique (débutant).</strong></li>
-                            </ul>
-                        </div>
-                    </div>
-                </section>
-
-                <div class="project-tech">
-                    <h2><i class="fas fa-tools"></i> Technologies</h2>
-                    <div class="tech-stack">
-                        <div class="tech-category">
-                            <h3><i class="fas fa-server"></i> Backend</h3>
-                            <ul><li><strong>Symfony</strong> : API et fixtures</li></ul>
-                        </div>
-                        <div class="tech-category">
-                            <h3><i class="fas fa-paint-brush"></i> Frontend et mobile</h3>
-                            <ul>
-                                <li><strong>React</strong> : interface web</li>
-                                <li><strong>Android</strong> : application mobile (en cours)</li>
-                            </ul>
-                        </div>
-                        <div class="tech-category">
-                            <h3><i class="fas fa-box"></i> Outils</h3>
-                            <ul>
-                                <li><strong>Docker</strong> : déploiement reproductible</li>
-                                <li><strong>SonarQube</strong> : analyse du code (prévue)</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-learnings">
-                    <h2><i class="fas fa-lightbulb"></i> Apprentissages</h2>
-                    <div class="learnings-list">
-                        <div class="learning-item">
-                            <h3>Ce que je mets en pratique</h3>
-                            <p>Le développement web avec Symfony et React, la conception de base de données et la gestion de projet.</p>
-                        </div>
-                        <div class="learning-item">
-                            <h3>Mes axes de progression</h3>
-                            <p>La mesure des performances, les tests, le déploiement en production et la veille.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </article>
-    </div>
+</div>
+</div>
+<nav class="suite" aria-label="Autres projets"><div class="cadre"><a href="project2.html"><span>Projet précédent</span>Machines Virtuelles &amp; Serveurs</a><a href="index.html#projects"><span>Retour</span>Tous les projets</a><a href="project6.html"><span>Projet suivant</span>Noodle</a></div></nav>
 </main>
-
-<footer class="footer">
-    <div class="container">
-        <p>&copy; 2026 Chloé Larcher-Hachez — Portfolio</p>
-        <div class="social-links">
-            <a href="https://linkedin.com/in/chloe-larcher-hachez" aria-label="LinkedIn">LinkedIn</a>
-            <a href="https://github.com/chloe405" aria-label="GitHub">GitHub</a>
-        </div>
-    </div>
+<footer class="pied">
+  <div class="cadre">
+    <p>&copy; 2026 Chloé Larcher-Hachez, Portfolio</p>
+    <ul>
+      <li><a href="mailto:chloe.larcherhachez@yahoo.com">Email</a></li>
+      <li><a href="https://linkedin.com/in/chloe-larcher-hachez">LinkedIn</a></li>
+      <li><a href="https://github.com/chloe405">GitHub</a></li>
+      <li><a href="assets/docs/cv_chloe_larcher_hachez.pdf" download>CV (PDF)</a></li>
+    </ul>
+  </div>
 </footer>
-
-<script src="js/script.js"></script>
-<script>
-    document.addEventListener('DOMContentLoaded', function () {
-        const thumbs = document.querySelectorAll('.gallery-thumbs .thumb');
-        const mainImg = document.querySelector('.gallery-main .project-img');
-        thumbs.forEach(thumb => {
-            thumb.addEventListener('click', function () {
-                thumbs.forEach(t => t.classList.remove('active'));
-                this.classList.add('active');
-                if (mainImg) {
-                    mainImg.src = this.src;
-                    mainImg.alt = this.alt;
-                }
-            });
-        });
-    });
-</script>
+<script src="js/script.js" defer></script>
 </body>
 </html>

@@ -7,6 +7,34 @@ document.addEventListener('DOMContentLoaded', function () {
     const mobileOverlay = document.getElementById('mobileOverlay');
     const navLinks    = document.querySelectorAll('.nav-link');
 
+    const main = document.querySelector('main');
+    if (main && !main.id) main.id = 'contenu-principal';
+
+    if (!document.querySelector('.skip-link')) {
+        const skipLink = document.createElement('a');
+        skipLink.className = 'skip-link';
+        skipLink.href = '#contenu-principal';
+        skipLink.textContent = 'Aller au contenu';
+        document.body.prepend(skipLink);
+    }
+
+    if (!document.querySelector('.back-to-top')) {
+        const backToTop = document.createElement('button');
+        backToTop.type = 'button';
+        backToTop.className = 'back-to-top';
+        backToTop.setAttribute('aria-label', 'Revenir en haut de la page');
+        backToTop.innerHTML = '<i class="fas fa-arrow-up" aria-hidden="true"></i>';
+        document.body.appendChild(backToTop);
+
+        backToTop.addEventListener('click', function () {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        window.addEventListener('scroll', function () {
+            backToTop.classList.toggle('visible', window.scrollY > 600);
+        }, { passive: true });
+    }
+
     // Scroll navbar effect
     window.addEventListener('scroll', function () {
         navbar && navbar.classList.toggle('scrolled', window.scrollY > 50);
@@ -14,19 +42,26 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // Mobile menu toggle
     if (hamburgerBtn && navMenu) {
+        hamburgerBtn.setAttribute('aria-controls', 'navMenu');
+        navMenu.setAttribute('aria-hidden', 'true');
+
         function openMenu() {
             hamburgerBtn.classList.add('active');
             navMenu.classList.add('active');
             mobileOverlay && mobileOverlay.classList.add('active');
             hamburgerBtn.setAttribute('aria-expanded', 'true');
-            document.body.style.overflow = 'hidden';
+            navMenu.setAttribute('aria-hidden', 'false');
+            document.body.classList.add('menu-open');
+            navLinks[0]?.focus();
         }
-        function closeMenu() {
+        function closeMenu({ restoreFocus = false } = {}) {
             hamburgerBtn.classList.remove('active');
             navMenu.classList.remove('active');
             mobileOverlay && mobileOverlay.classList.remove('active');
             hamburgerBtn.setAttribute('aria-expanded', 'false');
-            document.body.style.overflow = '';
+            navMenu.setAttribute('aria-hidden', 'true');
+            document.body.classList.remove('menu-open');
+            if (restoreFocus) hamburgerBtn.focus();
         }
 
         hamburgerBtn.addEventListener('click', function () {
@@ -40,7 +75,31 @@ document.addEventListener('DOMContentLoaded', function () {
         }));
 
         document.addEventListener('keydown', function (e) {
-            if (e.key === 'Escape' && navMenu.classList.contains('active')) closeMenu();
+            if (e.key === 'Escape' && navMenu.classList.contains('active')) {
+                closeMenu({ restoreFocus: true });
+            }
+
+            if (e.key === 'Tab' && navMenu.classList.contains('active')) {
+                const focusable = [...navMenu.querySelectorAll('a, button')]
+                    .filter(element => !element.hasAttribute('disabled'));
+                if (!focusable.length) return;
+
+                const first = focusable[0];
+                const last = focusable[focusable.length - 1];
+                if (e.shiftKey && document.activeElement === first) {
+                    e.preventDefault();
+                    hamburgerBtn.focus();
+                } else if (!e.shiftKey && document.activeElement === last) {
+                    e.preventDefault();
+                    hamburgerBtn.focus();
+                }
+            }
+        });
+
+        window.addEventListener('resize', function () {
+            if (window.innerWidth > 968 && navMenu.classList.contains('active')) {
+                closeMenu();
+            }
         });
     }
 

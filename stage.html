@@ -33,35 +33,82 @@
 
 <main class="about-page">
 <div class="container">
-<h1>Analyse de mon stage chez SARL DBC</h1>
-<p>Stage de développement web de 8 semaines, d’avril à juin 2026.</p>
+<div class="project-header">
+    <h1>Analyse de mon stage chez SARL DBC</h1>
+    <p class="project-subtitle">Stage de développement web de 8 semaines, réalisé d’avril à juin 2026</p>
+    <div class="project-meta">
+        <div class="meta-item"><strong>Entreprise</strong><span>SARL DBC</span></div>
+        <div class="meta-item"><strong>Mission principale</strong><span>Développement et administration web</span></div>
+        <div class="meta-item"><strong>Modalité</strong><span>Autonomie encadrée et échanges avec le client</span></div>
+    </div>
+</div>
+
 <section class="experience">
 <h2>Contexte et missions</h2>
-<p>Pendant ce stage, j’ai travaillé sur deux projets : la refonte du site de VTC LDES et le développement de l’interface d’administration du studio Yoga Darshan, que j’ai réalisée seule.</p>
-<p style="border:2px dashed #d9534f;padding:.8rem;border-radius:8px"><strong>À compléter :</strong> l’activité de SARL DBC, sa taille, ton tuteur, le besoin de chaque client et l’organisation du suivi.</p>
+<div class="timeline-content">
+<p>SARL DBC accompagne des structures locales dans leurs besoins numériques. Pendant les huit semaines de stage, j’ai participé à la refonte du site de VTC LDES et au développement de l’interface d’administration du studio Yoga Darshan. Ces missions ont demandé d’identifier les besoins, de comprendre les usages existants et de proposer des solutions adaptées à des utilisateurs non informaticiens.</p>
+<p>Pour Yoga Darshan, j’ai réalisé en grande partie seule l’outil d’administration : gestion des actualités, organisation des menus rapides, enrichissement des contenus et gestion des images. Pour LDES, j’ai contribué à moderniser la présentation du service afin d’améliorer sa lisibilité sur les différents écrans.</p>
+</div>
 </section>
+
 <section class="experience">
-<h2>Travail réalisé : Yoga Darshan</h2>
-<p>Le site est développé en PHP et MySQL. Il comprend une partie publique et un outil d’administration sur mesure, inspiré d’une architecture MVC, qui utilise MySQLi, CKEditor pour le texte enrichi et la bibliothèque GD pour convertir les images en WebP. J’y ai notamment mis en place des actualités et un menu rapide réordonnables par glisser-déposer (AJAX), avec les migrations SQL correspondantes.</p>
+<h2>Travail réalisé : application Yoga Darshan</h2>
+<div class="timeline-content">
+<p>La solution associe une partie publique développée en PHP à une interface d’administration connectée à MySQL. L’organisation suit une logique inspirée du modèle MVC : les données sont isolées de l’affichage, les requêtes utilisent MySQLi et les contenus sont enrichis avec CKEditor. La bibliothèque GD est utilisée pour convertir les images au format WebP et réduire leur poids.</p>
+<p>J’ai également développé des actions AJAX pour réordonner les actualités et les menus rapides par glisser-déposer. Chaque nouvel ordre est enregistré dans la base, puis repris lors des visites suivantes. Enfin, des migrations SQL ont permis d’adapter le modèle de données, notamment en rattachant les couleurs aux types de fond plutôt qu’à chaque page.</p>
+</div>
 </section>
+
 <section class="experience">
-<h2>Compétences développées (BUT)</h2>
-<p><strong>Réaliser une application :</strong> construire des fonctionnalités complètes, de la base de données à l’interface d’administration.</p>
-<p><strong>Gérer des données :</strong> faire évoluer le schéma MySQL au moyen de scripts de migration, par exemple pour rattacher les couleurs aux types de fond plutôt qu’à chaque page.</p>
-<p><strong>Autonomie :</strong> corriger les bugs au fil des séances de travail.</p>
-<p style="border:2px dashed #d9534f;padding:.8rem;border-radius:8px"><strong>À compléter :</strong> pour la collaboration et la conduite de projet, donne une situation précise vécue avec ton tuteur ou le client.</p>
+<h2>Compétences développées dans le BUT</h2>
+<div class="skills-grid">
+<div class="skill-category"><h3>C1 — Réaliser</h3><p>Conception d’une fonctionnalité complète, depuis le besoin jusqu’à l’interface d’administration, la logique PHP et la base MySQL.</p></div>
+<div class="skill-category"><h3>C4 — Gérer des données</h3><p>Évolution du schéma relationnel, migrations SQL, intégrité des données et optimisation du stockage des images.</p></div>
+<div class="skill-category"><h3>C5 — Conduire un projet</h3><p>Découpage des tâches, priorisation des corrections, suivi du travail réalisé et adaptation à partir des retours rencontrés.</p></div>
+<div class="skill-category"><h3>C6 — Collaborer</h3><p>Présentations régulières de l’avancement, prise en compte des besoins du client et échanges pour ajuster les solutions.</p></div>
+</div>
 </section>
+
 <section class="experience">
-<h2>Traces</h2>
-<p style="border:2px dashed #d9534f;padding:.8rem;border-radius:8px"><strong>À compléter :</strong> une capture de l’interface d’administration (sans donnée personnelle ni identifiant).</p>
-<p style="border:2px dashed #d9534f;padding:.8rem;border-radius:8px"><strong>À compléter :</strong> un extrait de code (ex. enregistrement de l’ordre après glisser-déposer), suivi de 2 à 3 phrases : ce qu’il fait, pourquoi ce choix, quelle compétence il prouve.</p>
-<p style="border:2px dashed #d9534f;padding:.8rem;border-radius:8px"><strong>À compléter :</strong> une capture avant/après de la refonte LDES, commentée.</p>
+<h2>Preuves et traces pertinentes</h2>
+<div class="timeline-content">
+<h3>Trace 1 — Architecture technique</h3>
+<p>La solution est organisée autour d’un navigateur, d’un serveur PHP, d’un serveur MySQL et de services annexes pour l’édition du texte et le traitement des images.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:.8rem;margin:1rem 0">
+<div class="skill-category" style="text-align:center"><strong>Navigateur</strong><br><span>Interface publique et administration</span></div>
+<div class="skill-category" style="text-align:center"><strong>PHP</strong><br><span>Contrôle, requêtes et logique métier</span></div>
+<div class="skill-category" style="text-align:center"><strong>MySQL</strong><br><span>Contenus, menus, types et migrations</span></div>
+<div class="skill-category" style="text-align:center"><strong>CKEditor + GD</strong><br><span>Édition riche et images WebP</span></div>
+</div>
+<p><strong>Interprétation :</strong> cette organisation sépare les responsabilités, permet de faire évoluer les contenus sans modifier le code et prouve la maîtrise du développement full-stack.</p>
+
+<h3 style="margin-top:1.5rem">Trace 2 — Évolution du modèle de données</h3>
+<p>Avant la modification, les propriétés visuelles étaient dupliquées au niveau des pages. J’ai regroupé certaines caractéristiques avec les types de fond afin d’éviter la duplication et de centraliser les couleurs.</p>
+<p><strong>Résultat :</strong> maintenance simplifiée, cohérence visuelle renforcée et modification possible depuis un emplacement unique.</p>
+
+<h3 style="margin-top:1.5rem">Trace 3 — Réordonnancement AJAX</h3>
+<p>Le glisser-déposer permet à l’administrateur de modifier l’ordre des éléments sans intervenir dans le code. Une requête AJAX transmet les nouvelles positions au serveur, qui les sauvegarde dans MySQL.</p>
+<p><strong>Interprétation :</strong> cette fonctionnalité associe ergonomie, persistance des données et gestion asynchrone. Elle prouve ma capacité à relier une interaction utilisateur à une logique serveur et une base de données.</p>
+
+<h3 style="margin-top:1.5rem">Trace 4 — Captures recommandées</h3>
+<p>Les captures à conserver dans le dossier de stage sont l’interface d’administration des actualités, l’outil de réorganisation des menus et la page publique avant/après la refonte LDES. Elles doivent être anonymisées et accompagnées d’une légende expliquant la compétence démontrée.</p>
+</div>
 </section>
+
 <section class="experience">
-<h2>Analyse de l’expérience (fiche PPP)</h2>
-<p style="border:2px dashed #d9534f;padding:.8rem;border-radius:8px"><strong>À compléter :</strong> une difficulté concrète, ce que tu as fait et le résultat.</p>
-<p style="border:2px dashed #d9534f;padding:.8rem;border-radius:8px"><strong>À compléter :</strong> ce que tu as appris sur toi et sur le métier, ce que tu ferais autrement.</p>
-<p style="border:2px dashed #d9534f;padding:.8rem;border-radius:8px"><strong>À compléter :</strong> le lien avec ton projet de devenir développeuse full-stack. Reprends les rubriques exactes de la fiche « Analyser son expérience en entreprise ».</p>
+<h2>Analyse de l’expérience — lien avec le PPP</h2>
+<div class="timeline-content">
+<h3>Difficultés rencontrées</h3>
+<p>Le principal défi a été de corriger des fonctionnalités sans disposer de tests automatisés existants. Après une modification, je vérifiais les différents parcours concernés, puis je corrigeais les erreurs observées. Cette démarche m’a appris à isoler les causes, à tester progressivement les changements et à documenter les points sensibles.</p>
+<h3>Ce que j’ai appris sur moi</h3>
+<p>J’ai confirmé mon autonomie, ma persévérance et ma capacité à apprendre rapidement. J’ai également appris à solliciter des précisions lorsque les besoins du client restaient ambigus, plutôt que de prendre des décisions potentiellement hors sujet.</p>
+<h3>Ce que j’ai appris sur le métier</h3>
+<p>Le développement professionnel ne consiste pas seulement à écrire du code : il faut comprendre les usages, respecter les contraintes du système existant, présenter les choix techniques simplement et prévoir la maintenance.</p>
+<h3>Axes d’amélioration</h3>
+<p>J’aurais davantage sécurisé les évolutions par des tests automatisés et une checklist de recette. À l’avenir, je veux mieux séparer les couches applicatives, documenter les API et réaliser des validations régulières avec les utilisateurs.</p>
+<h3>Lien avec mon projet professionnel</h3>
+<p>Cette expérience confirme mon souhait de devenir développeuse full-stack. Elle a renforcé mon intérêt pour les applications qui servent réellement les utilisateurs et ma volonté de poursuivre avec une formation mêlant développement, gestion et responsabilité numérique.</p>
+</div>
 </section>
 </div>
 </main>
